@@ -1,1 +1,186 @@
-vvape monitor españa 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VVAPE Monitor España</title>
+<style>
+:root {
+  --bg:#080914;
+  --panel:#111326;
+  --purple:#9b5cff;
+  --blue:#27d7ff;
+  --text:#f4f3ff;
+  --muted:#9698b5;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:radial-gradient(circle at 50% 0%,#21133c 0%,var(--bg) 48%);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+}
+header{
+  padding:25px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #292541;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--blue)}
+.status{color:#61f5bd;font-size:12px}
+main{max-width:1100px;margin:auto;padding:28px 18px}
+h1{font-size:34px;margin-bottom:8px}
+.subtitle{color:var(--muted);line-height:1.5}
+.card{
+  background:linear-gradient(145deg,#17182f,#101122);
+  border:1px solid #343052;
+  border-radius:18px;
+  padding:23px;
+  margin:20px 0;
+  box-shadow:0 10px 35px #0005;
+}
+.eyebrow{color:var(--blue);font-size:12px;letter-spacing:2px;font-weight:bold}
+.amount{
+  font-size:clamp(35px,8vw,60px);
+  font-weight:900;
+  margin:15px 0;
+  background:linear-gradient(90deg,#bd82ff,#38dcff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.note{font-size:12px;color:var(--muted);line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.stat{font-size:25px;font-weight:bold;margin:12px 0}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.link{
+  display:inline-block;
+  background:#272044;
+  border:1px solid #7651b5;
+  border-radius:10px;
+  padding:12px 16px;
+  margin:8px 8px 0 0;
+  color:white;
+}
+.tag{color:#c49cff;font-size:12px}
+footer{text-align:center;color:var(--muted);padding:30px;font-size:12px}
+hr{border:0;border-top:1px solid #302b48;margin:20px 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">V<span>VAPE</span></div>
+  <div class="status">● MONITOR ACTIVO</div>
+</header>
+
+<main>
+  <p class="eyebrow">VVAPE MONITOR ESPAÑA</p>
+  <h1>El mundo del vapeo, bajo control.</h1>
+  <p class="subtitle">
+    Información, dispositivos, líquidos, opiniones y seguimiento
+    de la fiscalidad del vapeo en España.
+  </p>
+
+  <section class="card">
+    <div class="eyebrow">ESTIMACIÓN DE RECAUDACIÓN FISCAL</div>
+    <div class="amount" id="tax">68.115.000 €</div>
+    <p class="note">
+      Referencia acumulada provisional hasta octubre de 2026:
+      68,115 millones de euros. La cifra posterior es una estimación
+      basada en el promedio diario de octubre, no una recaudación
+      oficial en tiempo real.
+    </p>
+    <hr>
+    <div class="grid">
+      <div>
+        <div class="tag">PROMEDIO DIARIO ESTIMADO</div>
+        <div class="stat">135.355 €</div>
+      </div>
+      <div>
+        <div class="tag">ÚLTIMA BASE DE REFERENCIA</div>
+        <div class="stat">Octubre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <h2>📊 Calculadora de impuestos</h2>
+  <section class="card">
+    <p class="subtitle">Calcula el impuesto según los mililitros y la concentración.</p>
+    <label for="ml">Cantidad de líquido (ml)</label><br><br>
+    <input id="ml" type="number" min="0" value="10"
+      style="padding:12px;width:100%;border-radius:8px;border:1px solid #555;background:#080914;color:white">
+    <br><br>
+    <label for="nic">Nicotina (mg/ml)</label><br><br>
+    <input id="nic" type="number" min="0" value="0"
+      style="padding:12px;width:100%;border-radius:8px;border:1px solid #555;background:#080914;color:white">
+    <div class="stat" id="result">1,50 €</div>
+    <p class="note">Cálculo orientativo con los tipos de referencia: 0,15 €/ml hasta 15 mg/ml y 0,20 €/ml por encima de 15 mg/ml. Verifica siempre la normativa vigente y su ámbito territorial.</p>
+  </section>
+
+  <h2>📦 Dispositivos y productos</h2>
+  <section class="card">
+    <div class="eyebrow">CATÁLOGOS DE REFERENCIA</div>
+    <h3>Consulta productos y novedades</h3>
+    <p class="subtitle">Accede a las tiendas de referencia para consultar sus catálogos.</p>
+    <a class="link" href="https://www.eciglogistica.com/" target="_blank" rel="noopener">Eciglogística ↗</a>
+    <a class="link" href="https://www.vaperalia.com/" target="_blank" rel="noopener">Vaperalia ↗</a>
+    <p class="note">Los enlaces llevan a las webs externas. Los productos, precios y existencias todavía no se importan automáticamente.</p>
+  </section>
+
+  <h2>⭐ Opiniones y análisis</h2>
+  <section class="card">
+    <div class="eyebrow">VVAPE REVIEWS</div>
+    <h3>Reseñas de dispositivos y líquidos</h3>
+    <p class="subtitle">
+      Un espacio para publicar análisis, características y opiniones
+      sobre productos de vapeo dirigidos a personas adultas.
+    </p>
+    <p class="tag">PRÓXIMAMENTE · CONTENIDO Y REVISIONES</p>
+  </section>
+
+  <h2>📡 Información y seguimiento</h2>
+  <section class="card">
+    <h3>Fiscalidad y normativa en España</h3>
+    <p class="subtitle">
+      Seguimiento de cambios normativos y publicaciones oficiales.
+      Las cifras estimadas se diferenciarán siempre de los datos oficiales.
+    </p>
+    <a class="link" href="https://www.boe.es/" target="_blank" rel="noopener">Consultar BOE ↗</a>
+    <a class="link" href="https://sede.agenciatributaria.gob.es/" target="_blank" rel="noopener">Agencia Tributaria ↗</a>
+  </section>
+</main>
+
+<footer>
+  VVAPE MONITOR ESPAÑA · Proyecto informativo independiente.<br>
+  Información para adultos. No se promueve el consumo de nicotina.
+</footer>
+
+<script>
+const taxBase = 68115000;
+const dailyEstimate = 4196000 / 31;
+const start = new Date("2026-11-01T00:00:00");
+function updateTax(){
+  const now = new Date();
+  const elapsed = Math.max(0,(now-start)/86400000);
+  const total = taxBase + elapsed*dailyEstimate;
+  document.getElementById("tax").textContent =
+    Math.floor(total).toLocaleString("es-ES")+" €";
+}
+function calculate(){
+  const ml = Math.max(0,Number(document.getElementById("ml").value)||0);
+  const nic = Math.max(0,Number(document.getElementById("nic").value)||0);
+  const rate = nic > 15 ? 0.20 : 0.15;
+  document.getElementById("result").textContent =
+    (ml*rate).toLocaleString("es-ES",{style:"currency",currency:"EUR"});
+}
+document.getElementById("ml").addEventListener("input",calculate);
+document.getElementById("nic").addEventListener("input",calculate);
+updateTax();
+calculate();
+setInterval(updateTax,1000);
+</script>
+</body>
+</html>
