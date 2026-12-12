@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -53,6 +54,8 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid var(--line)}
 th{color:var(--pink)}
 .note{background:var(--pale);border-left:3px solid var(--pink);padding:15px;border-radius:8px;line-height:1.6}
 .review{background:#fff5fa;border:1px solid var(--line);border-radius:15px;padding:18px;margin-top:15px;line-height:1.7}
+.review p{margin-bottom:0}
+.rating{color:#b42372;font-weight:bold}
 footer{background:#fff5fa;border-top:1px solid var(--line);padding:30px 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
 footer strong{color:var(--ink)}
 .modal{display:none;position:fixed;inset:0;background:#17121acc;z-index:20;overflow:auto;padding:20px}
@@ -60,7 +63,12 @@ footer strong{color:var(--ink)}
 .close{float:right;border:0;background:var(--light);padding:9px 13px;border-radius:9px;cursor:pointer}
 .modal img{width:100%;max-height:300px;object-fit:contain;background:var(--pale);border-radius:15px}
 a.source{color:#b42372}
-@media(max-width:600px){nav{justify-content:center}nav a{margin:0 6px}.hero{padding:35px 22px}.modal-content{padding:16px}}
+@media(max-width:600px){
+ nav{justify-content:center}
+ nav a{margin:0 6px}
+ .hero{padding:35px 22px}
+ .modal-content{padding:16px}
+}
 </style>
 </head>
 <body>
@@ -203,40 +211,71 @@ a.source{color:#b42372}
 <script>
 const products = [
 {
- id:"xros6",name:"XROS 6",brand:"Vaporesso",type:"Pod System",
+ id:"xros6",
+ name:"XROS 6",
+ brand:"Vaporesso",
+ type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_6-color-pc.webp",
- battery:"1800 mAh",power:"Hasta 30 W",screen:"TFT de 0,88 pulgadas",
- weight:"65 g",dimensions:"122 × 24,5 × 14,5 mm",
+ battery:"1800 mAh",
+ power:"Hasta 30 W",
+ screen:"TFT de 0,88 pulgadas",
+ weight:"65 g",
+ dimensions:"122 × 24,5 × 14,5 mm",
  charging:"USB-C · 3 A (5 V/3 A o 9 V/2 A)",
- capacity:"3 ml / 2 ml TPD",resistance:"0,6 Ω y 0,8 Ω en el kit",
+ capacity:"3 ml / 2 ml TPD",
+ resistance:"0,6 Ω y 0,8 Ω en el kit",
  technology:"COREX 3.0 · VENTURI · SSS 2.0",
  compatibility:"Familia de pods XROS. Confirmar resistencia y versión del cartucho.",
- draw:"MTL",review:"Valoración personal pendiente de añadir.",
+ draw:"Ambas (MTL y RDL)",
+ batteryReview:"Muy buena",
+ flavor:"Excelente",
+ comfort:"Muy cómodo",
+ rating:"Muy recomendable",
+ review:"El XROS 6 es un dispositivo ideal para quienes buscan tener el control de su experiencia. Permite controlar las caladas y ajustar la potencia, ofreciendo una experiencia muy cómoda y personalizable. Uno de sus puntos fuertes es que indica el tiempo restante de carga en pantalla. Además, destaca especialmente por su carga rápida, que resulta muy práctica en el día a día.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros6"
 },
 {
- id:"xros6mini",name:"XROS 6 Mini",brand:"Vaporesso",type:"Pod System",
+ id:"xros6mini",
+ name:"XROS 6 Mini",
+ brand:"Vaporesso",
+ type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_6_mini-colors.webp",
- battery:"1600 mAh",power:"Hasta 30 W",screen:"Indicador LED",
+ battery:"1600 mAh",
+ power:"Hasta 30 W",
+ screen:"Indicador LED",
  weight:"55,2 g (dato de la ficha oficial de serie)",
  dimensions:"110,7 × 24,55 × 14,65 mm",
  charging:"USB-C · 5 V/2 A",
- capacity:"3 ml / 2 ml TPD",resistance:"0,6 Ω incluido",
+ capacity:"3 ml / 2 ml TPD",
+ resistance:"0,6 Ω incluido",
  technology:"COREX 3.0 · VENTURI · SSS",
  compatibility:"Familia de pods XROS. Confirmar resistencia y versión del cartucho.",
- draw:"MTL",review:"Valoración personal pendiente de añadir.",
+ draw:"Ambas (MTL y RDL)",
+ batteryReview:"Muy buena",
+ flavor:"Excelente",
+ comfort:"Muy cómodo",
+ rating:"Muy recomendable",
+ review:"Si buscas un dispositivo de tamaño reducido, el XROS 6 Mini es una opción genial. Aunque no incorpora pantalla, cuenta con un magnífico indicador de batería que permite controlar fácilmente la autonomía. Además, dispone de carga rápida, igual que su hermano mayor, el XROS 6. Un dispositivo muy cómodo para llevar encima y disfrutar de una experiencia sencilla sin renunciar a buenas prestaciones.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros6-mini"
 },
 {
- id:"xrospro2",name:"XROS Pro 2",brand:"Vaporesso",type:"Pod System",
+ id:"xrospro2",
+ name:"XROS Pro 2",
+ brand:"Vaporesso",
+ type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_pro_2-Mob-01-kv.webp",
- battery:"2000 mAh",power:"Hasta 30 W",screen:"TFT de 0,96 pulgadas",
- weight:"65 g",dimensions:"125,6 × 25,7 × 18,4 mm",
+ battery:"2000 mAh",
+ power:"Hasta 30 W",
+ screen:"TFT de 0,96 pulgadas",
+ weight:"65 g",
+ dimensions:"125,6 × 25,7 × 18,4 mm",
  charging:"USB-C · 5 V/2 A",
- capacity:"3 ml / 2 ml TPD",resistance:"0,4 Ω y 0,6 Ω incluidas en el kit global",
+ capacity:"3 ml / 2 ml TPD",
+ resistance:"0,4 Ω y 0,6 Ω incluidas en el kit global",
  technology:"COREX 3.0",
  compatibility:"Familia de pods XROS. Confirmar resistencia y versión del cartucho.",
- draw:"MTL / calada cerrada",
+ draw:"Ambas (MTL y RDL)",
+ batteryReview:"Muy buena",
  rating:"Muy recomendable",
  review:"Dispositivo súper ligero y muy cómodo de llevar. Buena regulación de aire y, además, al cargarlo indica el tiempo que falta para completar la carga.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros-pro2"
@@ -247,10 +286,13 @@ function renderProducts(){
  const q=document.getElementById("search").value.toLowerCase();
  const brand=document.getElementById("brand").value;
  const type=document.getElementById("type").value;
+
  const filtered=products.filter(p=>
   (p.name+" "+p.brand).toLowerCase().includes(q) &&
-  (!brand||p.brand===brand) && (!type||p.type===type)
+  (!brand||p.brand===brand) &&
+  (!type||p.type===type)
  );
+
  document.getElementById("productGrid").innerHTML=filtered.map(p=>`
  <article class="card">
   <img src="${p.image}" alt="${p.name}" loading="lazy">
@@ -258,57 +300,118 @@ function renderProducts(){
    <span class="tag">${p.brand} · ${p.type}</span>
    <h3>${p.name}</h3>
    <p>${p.battery} · ${p.power} · ${p.draw}</p>
+   <p class="rating">${p.rating || "Valoración pendiente"}</p>
    <button class="btn" onclick="openProduct('${p.id}')">Ver ficha</button>
   </div>
  </article>`).join("") || "<p>No se han encontrado dispositivos.</p>";
 }
+
 function openProduct(id){
  const p=products.find(x=>x.id===id);
+ const specs=[
+  ["Batería",p.battery],
+  ["Potencia",p.power],
+  ["Pantalla",p.screen],
+  ["Peso",p.weight],
+  ["Dimensiones",p.dimensions],
+  ["Carga",p.charging],
+  ["Capacidad",p.capacity],
+  ["Resistencias",p.resistance],
+  ["Tecnología",p.technology],
+  ["Tipo de calada",p.draw]
+ ];
+
  document.getElementById("modalBody").innerHTML=`
  <span class="tag">${p.brand} · ${p.type}</span>
  <h2>${p.name}</h2>
  <img src="${p.image}" alt="${p.name}">
  <div class="specs">
- ${[
- ["Batería",p.battery],["Potencia",p.power],["Pantalla",p.screen],
- ["Peso",p.weight],["Dimensiones",p.dimensions],["Carga",p.charging],
- ["Capacidad",p.capacity],["Resistencias",p.resistance],
- ["Tecnología",p.technology],["Calada",p.draw]
- ].map(s=>`<div class="spec"><small>${s[0]}</small><strong>${s[1]}</strong></div>`).join("")}
+ ${specs.map(s=>`
+  <div class="spec">
+   <small>${s[0]}</small>
+   <strong>${s[1] || "Pendiente de confirmar"}</strong>
+  </div>`).join("")}
  </div>
- <h3>Compatibilidad</h3><p>${p.compatibility}</p>
+ <h3>Compatibilidad</h3>
+ <p>${p.compatibility}</p>
  <div class="review">
- <strong>Opinión de Jorge</strong>
- ${p.rating?`<p><b>${p.rating}</b></p>`:""}
- <p>${p.review}</p>
+  <strong>Opinión de Jorge</strong>
+  <p class="rating">${p.rating || "Valoración pendiente"}</p>
+  ${p.batteryReview?`<p><b>Batería:</b> ${p.batteryReview}</p>`:""}
+  ${p.flavor?`<p><b>Sabor:</b> ${p.flavor}</p>`:""}
+  ${p.comfort?`<p><b>Comodidad:</b> ${p.comfort}</p>`:""}
+  <p>${p.review}</p>
  </div>
- <p><small>Las especificaciones técnicas proceden de la documentación del fabricante. La opinión es personal.</small></p>
- <a class="source" href="${p.source}" target="_blank" rel="noopener">Consultar ficha oficial de Vaporesso</a>`;
+ <p><small>Las especificaciones técnicas deben contrastarse con la documentación del fabricante. La opinión es personal.</small></p>
+ <a class="source" href="${p.source}" target="_blank" rel="noopener">Consultar ficha oficial de Vaporesso</a>
+ `;
  document.getElementById("modal").style.display="block";
 }
-function closeModal(){document.getElementById("modal").style.display="none"}
+
+function closeModal(){
+ document.getElementById("modal").style.display="none";
+}
+
 function setupCompare(){
  ["compareA","compareB"].forEach(id=>{
-  document.getElementById(id).innerHTML=products.map(p=>`<option value="${p.id}">${p.name}</option>`).join("");
+  document.getElementById(id).innerHTML=products.map(p=>
+   `<option value="${p.id}">${p.name}</option>`
+  ).join("");
  });
  document.getElementById("compareB").selectedIndex=1;
 }
+
 function compare(){
  const a=products.find(p=>p.id===document.getElementById("compareA").value);
  const b=products.find(p=>p.id===document.getElementById("compareB").value);
- if(a.id===b.id){document.getElementById("comparison").innerHTML="Selecciona dos modelos diferentes.";return}
- const rows=[["Batería","battery"],["Potencia","power"],["Pantalla","screen"],["Peso","weight"],["Dimensiones","dimensions"],["Carga","charging"],["Capacidad","capacity"],["Resistencias","resistance"],["Tecnología","technology"],["Calada","draw"]];
- document.getElementById("comparison").innerHTML=`<div style="overflow-x:auto"><table><tr><th>Característica</th><th>${a.name}</th><th>${b.name}</th></tr>${rows.map(r=>`<tr><td>${r[0]}</td><td>${a[r[1]]}</td><td>${b[r[1]]}</td></tr>`).join("")}</table></div>`;
+
+ if(a.id===b.id){
+  document.getElementById("comparison").innerHTML="Selecciona dos modelos diferentes.";
+  return;
+ }
+
+ const rows=[
+  ["Batería","battery"],
+  ["Potencia","power"],
+  ["Pantalla","screen"],
+  ["Peso","weight"],
+  ["Dimensiones","dimensions"],
+  ["Carga","charging"],
+  ["Capacidad","capacity"],
+  ["Resistencias","resistance"],
+  ["Tecnología","technology"],
+  ["Tipo de calada","draw"]
+ ];
+
+ document.getElementById("comparison").innerHTML=`
+ <div style="overflow-x:auto">
+ <table>
+ <tr><th>Característica</th><th>${a.name}</th><th>${b.name}</th></tr>
+ ${rows.map(r=>`
+  <tr>
+   <td>${r[0]}</td>
+   <td>${a[r[1]] || "Pendiente"}</td>
+   <td>${b[r[1]] || "Pendiente"}</td>
+  </tr>`).join("")}
+ </table>
+ </div>`;
 }
+
 function calculate(){
  const amount=Number(document.getElementById("amount").value);
  const rate=Number(document.getElementById("rate").value);
+
  if(!Number.isFinite(amount)||!Number.isFinite(rate)||amount<0||rate<0){
-  document.getElementById("calcResult").textContent="Introduce cantidades válidas.";return;
+  document.getElementById("calcResult").textContent="Introduce cantidades válidas.";
+  return;
  }
- document.getElementById("calcResult").textContent="Resultado matemático: "+(amount*rate/100).toFixed(2)+" €";
+
+ document.getElementById("calcResult").textContent=
+  "Resultado matemático: "+(amount*rate/100).toFixed(2)+" €";
 }
-renderProducts();setupCompare();
+
+renderProducts();
+setupCompare();
 </script>
 </body>
 </html>
