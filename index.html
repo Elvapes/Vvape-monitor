@@ -6,123 +6,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#fff5fa">
 <title>Jorge Ventura | VVape Revisiones</title>
-<meta name="description" content="Jorge Ventura · VVape Revisiones. Información técnica, análisis y comparativas de dispositivos para adultos.">
+<meta name="description" content="Catálogo técnico y revisiones independientes de dispositivos de vapeo para adultos. Jorge Ventura - VVape Revisiones.">
 <style>
 :root{
- --pink:#ec4899;
- --pink2:#f472b6;
- --soft:#fce7f3;
- --pale:#fff5fa;
- --ink:#29212a;
- --muted:#766a74;
- --white:#fff;
- --line:#f3c9df;
- --shadow:0 12px 35px rgba(205,80,145,.10);
+ --pink:#ed4c9b;--pink2:#ff8bc4;--pale:#fff0f7;
+ --ink:#29232a;--muted:#77717a;--white:#fff;
+ --line:#f1dce7;--shadow:0 12px 35px #9d47751a;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
- margin:0;background:var(--pale);color:var(--ink);
- font-family:Arial,Helvetica,sans-serif;
-}
-header{
- position:sticky;top:0;z-index:10;background:#ffffffed;
- backdrop-filter:blur(15px);border-bottom:1px solid var(--line);
-}
-.nav{
- max-width:1180px;margin:auto;padding:15px 20px;
- display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;
-}
-.logo{font-weight:900;letter-spacing:.5px;font-size:16px}
+body{margin:0;background:#fffafd;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}
+header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:18px;font-weight:900;letter-spacing:-.5px}
 .logo span{color:var(--pink)}
-nav{display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
-nav a{color:var(--ink);font-weight:bold;text-decoration:none}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:13px;font-weight:700}
 nav a:hover{color:var(--pink)}
-main{max-width:1180px;margin:auto;padding:25px 20px 60px}
-.hero{
- padding:65px 30px;border:1px solid var(--line);border-radius:26px;
- background:linear-gradient(125deg,#fff 5%,#ffe4f1 55%,#fbcfe8);
- position:relative;overflow:hidden;box-shadow:var(--shadow);
-}
-.hero:after{
- content:"VV";position:absolute;right:4%;top:0;
- font-size:190px;font-weight:900;color:#e8439310;
-}
-.tag{
- display:inline-block;border:1px solid #ec8cbd;border-radius:30px;
- padding:8px 13px;color:#c02675;font-size:11px;
- letter-spacing:1.5px;text-transform:uppercase;background:#ffffffb8;
-}
-h1{font-size:clamp(35px,6vw,65px);line-height:1.04;margin:20px 0 12px;max-width:760px}
-h1 span,.gradient{
- background:linear-gradient(90deg,#db2777,#f472b6);
- -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.hero p{max-width:650px;color:#62515c;line-height:1.8}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-.btn{
- display:inline-block;padding:13px 18px;border-radius:12px;font-weight:bold;
- background:linear-gradient(90deg,#db2777,#f472b6);
- color:white;border:0;cursor:pointer;text-decoration:none;
- box-shadow:0 6px 18px #e879ad40;
-}
-.btn.secondary{background:white;color:#c02675;border:1px solid var(--line);box-shadow:none}
-section{margin-top:48px;scroll-margin-top:95px}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:18px}
-h2{font-size:27px;margin:0 0 8px}
-.sub{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{
- background:white;border:1px solid var(--line);border-radius:18px;
- padding:21px;box-shadow:var(--shadow);
-}
-.card h3{margin:0 0 9px}
-.card p{color:var(--muted);font-size:14px;line-height:1.7}
-.brand{font-size:11px;color:#db2777;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:9px;font-weight:bold}
-.status{display:inline-block;font-size:11px;padding:7px 10px;border-radius:20px;background:#fce7f3;color:#be185d}
-.status.pending{background:#fff3dc;color:#95600b}
-.device-icon{
- height:105px;border-radius:14px;background:linear-gradient(135deg,#fff0f7,#fbcfe8);
- display:grid;place-items:center;font-size:38px;color:#db2777;margin-bottom:15px;
-}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
-.filters button{
- background:white;color:#75435e;border:1px solid var(--line);
- padding:9px 13px;border-radius:22px;cursor:pointer;
-}
-.filters button.active{background:#db2777;color:white;border-color:#db2777}
-input,select{
- background:#fff;border:1px solid var(--line);color:var(--ink);
- border-radius:10px;padding:12px;width:100%;margin:7px 0 13px;
-}
-input:focus{outline:2px solid #f9a8d4}
-label{font-size:13px;color:#62515c;font-weight:bold}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.stat{font-size:29px;font-weight:900;color:#db2777;margin:12px 0}
-.note{font-size:12px;color:var(--muted);line-height:1.7}
-.table-wrap{overflow-x:auto}
-table{width:100%;border-collapse:collapse;font-size:14px}
-td,th{padding:12px;text-align:left;border-bottom:1px solid var(--line)}
-th{color:#c02675}
-.score{color:#db2777;font-weight:bold}
-.warning{
- border:1px solid #f0c77b;background:#fff9e9;padding:16px;
- border-radius:13px;color:#76551d;font-size:13px;line-height:1.7;
-}
-.hidden{display:none}
-footer{
- border-top:1px solid var(--line);padding:30px 20px;
- text-align:center;color:var(--muted);font-size:12px;background:white;
-}
-footer p{line-height:1.7}
-a{color:#c02675}
-.card a{font-weight:bold}
-@media(max-width:600px){
- .hero{padding:42px 20px}
- .hero:after{font-size:100px;top:20px}
- nav{gap:11px}
- .nav{justify-content:center}
-}
+.hero{padding:75px 20px 65px;background:linear-gradient(125deg,#fff1f8,#fff 55%,#ffe1ef);text-align:center}
+.eyebrow{color:var(--pink);font-weight:800;letter-spacing:2px;font-size:11px}
+.hero h1{font-size:clamp(34px,6vw,65px);margin:14px 0 12px;line-height:1.04}
+.hero h1 span{color:var(--pink)}
+.hero p{max-width:650px;margin:0 auto;color:#716874;line-height:1.7}
+.hero-buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:25px}
+.btn{border:0;border-radius:30px;padding:13px 20px;background:var(--pink);color:white;font-weight:800;text-decoration:none;cursor:pointer}
+.btn.secondary{background:white;color:var(--pink);border:1px solid var(--line)}
+.wrap{max-width:1180px;margin:auto;padding:55px 20px}
+.section-head{margin-bottom:25px}
+.section-head small{color:var(--pink);font-weight:900;letter-spacing:1.5px}
+.section-head h2{font-size:clamp(25px,4vw,36px);margin:8px 0}
+.section-head p{color:var(--muted);line-height:1.6;margin:0}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}
+.filter{border:1px solid var(--line);background:white;border-radius:30px;padding:9px 15px;cursor:pointer;font-weight:700;color:#625965}
+.filter.active,.filter:hover{background:var(--pink);color:white;border-color:var(--pink)}
+.search{width:100%;padding:14px 17px;border:1px solid var(--line);border-radius:14px;font-size:15px;outline:none}
+.search:focus{border-color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}
+.product{background:white;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:.2s}
+.product:hover{transform:translateY(-4px)}
+.product-image{height:225px;background:linear-gradient(145deg,#fff4f9,#fff);display:flex;align-items:center;justify-content:center;padding:15px}
+.product-image img{width:100%;height:100%;object-fit:contain}
+.product-body{padding:20px}
+.tag{display:inline-block;background:var(--pale);color:#c52e7c;border-radius:20px;padding:6px 10px;font-size:10px;font-weight:900}
+.product h3{margin:12px 0 7px;font-size:21px}
+.product p{font-size:13px;color:var(--muted);line-height:1.5;min-height:39px}
+.specs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}
+.specs span{background:#faf6f8;padding:7px 9px;border-radius:9px;font-size:11px;font-weight:700}
+.product button{width:100%;margin-top:8px}
+.status{font-size:11px;color:#8a687b;margin-top:12px}
+.notice{background:#fff5fa;border:1px solid var(--line);border-radius:15px;padding:16px;color:#705b68;font-size:13px;line-height:1.6;margin-top:22px}
+.brand-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}
+.brand{padding:20px 12px;text-align:center;background:white;border:1px solid var(--line);border-radius:15px;font-weight:900;color:#4c3b48}
+.brand span{display:block;color:var(--pink);font-size:11px;margin-top:6px}
+.panel{background:white;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+label{display:block;font-size:13px;font-weight:800;margin:14px 0 7px}
+input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:14px}
+.result{font-size:27px;color:var(--pink);font-weight:900;margin-top:15px}
+footer{background:#29232a;color:white;padding:35px 20px;text-align:center}
+footer p{font-size:12px;color:#d9cbd3;line-height:1.6}
+.modal{display:none;position:fixed;inset:0;background:#21151dcc;z-index:50;padding:20px;overflow:auto}
+.modal.open{display:block}
+.modal-card{max-width:760px;background:white;border-radius:22px;margin:30px auto;padding:25px;position:relative}
+.close{float:right;border:0;background:var(--pale);color:var(--pink);border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer}
+.modal-card img{width:100%;height:230px;object-fit:contain;background:#fff5fa;border-radius:15px}
+.modal-card h2{margin-bottom:5px}
+.modal-card p,.modal-card li{line-height:1.6;color:#625965;font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:55px 18px}.wrap{padding:42px 17px}}
 </style>
 </head>
 <body>
@@ -131,234 +83,236 @@ a{color:#c02675}
  <div class="nav">
   <div class="logo">JORGE VENTURA <span>· VVAPE REVISIONES</span></div>
   <nav>
-   <a href="#inicio">Inicio</a>
-   <a href="#catalogo">Dispositivos</a>
+   <a href="#catalogo">Catálogo</a>
+   <a href="#marcas">Marcas</a>
    <a href="#comparador">Comparador</a>
-   <a href="#resistencias">Recambios</a>
    <a href="#monitor">Monitor España</a>
+   <a href="#sobre">Sobre mí</a>
   </nav>
  </div>
 </header>
 
-<main>
-
-<section class="hero" id="inicio">
- <span class="tag">Análisis · Tecnología · Opinión</span>
+<section class="hero">
+ <div class="eyebrow">ANÁLISIS · TECNOLOGÍA · INFORMACIÓN</div>
  <h1>JORGE VENTURA<br><span>VVAPE REVISIONES</span></h1>
- <p>Un espacio dedicado a analizar dispositivos, conocer sus características técnicas, descubrir compatibilidades y comparar modelos. Información clara, opiniones propias y transparencia.</p>
- <div class="actions">
+ <p>Un espacio independiente para consultar dispositivos, características técnicas, compatibilidades y revisiones del mundo del vapeo.</p>
+ <div class="hero-buttons">
   <a class="btn" href="#catalogo">Explorar dispositivos</a>
-  <a class="btn secondary" href="#monitor">Monitor España</a>
+  <a class="btn secondary" href="#sobre">Conocer el proyecto</a>
  </div>
 </section>
 
-<section>
+<section class="wrap" id="catalogo">
  <div class="section-head">
-  <div>
-   <h2>Bienvenido a VVape Revisiones</h2>
-   <p class="sub">Un proyecto independiente sobre tecnología y dispositivos de vapeo, dirigido exclusivamente a adultos.</p>
+  <small>BASE DE DATOS</small>
+  <h2>Catálogo de dispositivos</h2>
+  <p>Consulta modelos, especificaciones y compatibilidades. La información técnica se irá ampliando y verificando por modelo.</p>
+ </div>
+ <input class="search" id="search" placeholder="Buscar por modelo o marca..." oninput="renderProducts()">
+ <div class="filters" id="filters">
+  <button class="filter active" data-brand="Todos">Todos</button>
+  <button class="filter" data-brand="Vaporesso">Vaporesso</button>
+  <button class="filter" data-brand="VOOPOO">VOOPOO</button>
+  <button class="filter" data-brand="Geekvape">Geekvape</button>
+  <button class="filter" data-brand="OXVA">OXVA</button>
+  <button class="filter" data-brand="Uwell">Uwell</button>
+  <button class="filter" data-brand="Otras">Otras marcas</button>
+ </div>
+ <div class="grid" id="products"></div>
+ <div class="notice">Catálogo en ampliación. Los modelos que todavía no tienen ficha técnica verificada no se presentan como productos analizados. Las valoraciones personales de Jorge se publicarán cuando exista una revisión real.</div>
+</section>
+
+<section class="wrap" id="marcas">
+ <div class="section-head">
+  <small>FABRICANTES</small>
+  <h2>Marcas del catálogo</h2>
+  <p>Organización por fabricantes para localizar más fácilmente cada familia de dispositivos.</p>
+ </div>
+ <div class="brand-grid">
+  <div class="brand">VAPORESSO<span>Serie XROS · Luxe · Armour · Gen</span></div>
+  <div class="brand">VOOPOO<span>Argus · Drag · Vinci · Doric</span></div>
+  <div class="brand">GEEKVAPE<span>Wenax · Aegis · Sonder</span></div>
+  <div class="brand">OXVA<span>Xlim · Nexlim · Origin</span></div>
+  <div class="brand">UWELL<span>Caliburn · Crown</span></div>
+  <div class="brand">LOST VAPE<span>Ursa · Thelema</span></div>
+  <div class="brand">INNOKIN<span>Pod · Kits</span></div>
+  <div class="brand">ASPIRE<span>Flexus · Gotek · Zelos</span></div>
+  <div class="brand">SMOK<span>Novo · Nord · RPM</span></div>
+  <div class="brand">DOTMOD<span>DotPod · DotAIO</span></div>
+  <div class="brand">ELEAF<span>iStick · iJust</span></div>
+  <div class="brand">JOYETECH<span>eGo · eRoll</span></div>
+ </div>
+</section>
+
+<section class="wrap" id="comparador">
+ <div class="section-head">
+  <small>HERRAMIENTA</small>
+  <h2>Comparador de dispositivos</h2>
+  <p>Selecciona dos modelos disponibles para consultar sus datos técnicos uno junto al otro.</p>
+ </div>
+ <div class="panel">
+  <div class="two">
+   <div><label>Primer dispositivo</label><select id="compareA"></select></div>
+   <div><label>Segundo dispositivo</label><select id="compareB"></select></div>
   </div>
- </div>
- <div class="grid">
-  <article class="card"><div class="brand">01 · Catálogo</div><h3>Dispositivos</h3><p>Marcas, modelos y fichas técnicas organizadas para consultar fácilmente.</p></article>
-  <article class="card"><div class="brand">02 · Compatibilidad</div><h3>Cartuchos y resistencias</h3><p>Información de referencias, ohmiajes y compatibilidades verificadas.</p></article>
-  <article class="card"><div class="brand">03 · Comparativas</div><h3>Comparador</h3><p>Consulta las diferencias técnicas entre dos modelos.</p></article>
-  <article class="card"><div class="brand">04 · Actualidad</div><h3>Monitor España</h3><p>Seguimiento informativo de fiscalidad y normativa del sector.</p></article>
+  <button class="btn" onclick="compare()">Comparar modelos</button>
+  <div id="compareResult"></div>
  </div>
 </section>
 
-<section id="catalogo">
+<section class="wrap" id="monitor">
  <div class="section-head">
-  <div><h2>Catálogo de dispositivos</h2><p class="sub">Selecciona una marca para consultar las familias incluidas.</p></div>
- </div>
- <div class="filters" id="brandFilters">
-  <button class="active" data-brand="Todas">Todas</button>
-  <button data-brand="Vaporesso">Vaporesso</button>
-  <button data-brand="VOOPOO">VOOPOO</button>
-  <button data-brand="Geekvape">Geekvape</button>
-  <button data-brand="OXVA">OXVA</button>
-  <button data-brand="Uwell">Uwell</button>
-  <button data-brand="Lost Vape">Lost Vape</button>
-  <button data-brand="Innokin">Innokin</button>
- </div>
- <div class="grid" id="deviceGrid">
-  <article class="card device" data-brand="Vaporesso">
-   <div class="device-icon">◈</div><div class="brand">Vaporesso</div>
-   <h3>Familia XROS</h3><p>Dispositivos tipo pod. Las especificaciones y compatibilidades se completarán por modelo.</p><span class="status pending">Ficha en preparación</span>
-  </article>
-  <article class="card device" data-brand="Vaporesso">
-   <div class="device-icon">◈</div><div class="brand">Vaporesso</div>
-   <h3>Luxe · Armour · Gen</h3><p>Familias de equipos con diferentes formatos y configuraciones.</p><span class="status pending">Fichas en preparación</span>
-  </article>
-  <article class="card device" data-brand="VOOPOO">
-   <div class="device-icon">⬡</div><div class="brand">VOOPOO</div>
-   <h3>Argus · Drag · Vinci · Doric</h3><p>Catálogo organizado por familias y referencias concretas.</p><span class="status pending">Fichas en preparación</span>
-  </article>
-  <article class="card device" data-brand="Geekvape">
-   <div class="device-icon">⬢</div><div class="brand">Geekvape</div>
-   <h3>Wenax · Aegis · Sonder</h3><p>Información técnica y recambios pendientes de verificar por modelo.</p><span class="status pending">Fichas en preparación</span>
-  </article>
-  <article class="card device" data-brand="OXVA">
-   <div class="device-icon">◇</div><div class="brand">OXVA</div>
-   <h3>Catálogo OXVA</h3><p>Modelos, características y accesorios de la marca.</p><span class="status pending">Fichas en preparación</span>
-  </article>
-  <article class="card device" data-brand="Uwell">
-   <div class="device-icon">◉</div><div class="brand">Uwell</div>
-   <h3>Catálogo Uwell</h3><p>Modelos y recambios organizados por referencia exacta.</p><span class="status pending">Fichas en preparación</span>
-  </article>
-  <article class="card device" data-brand="Lost Vape">
-   <div class="device-icon">✧</div><div class="brand">Lost Vape</div>
-   <h3>Catálogo Lost Vape</h3><p>Fichas técnicas pendientes de completar con documentación oficial.</p><span class="status pending">Fichas en preparación</span>
-  </article>
-  <article class="card device" data-brand="Innokin">
-   <div class="device-icon">◎</div><div class="brand">Innokin</div>
-   <h3>Catálogo Innokin</h3><p>Modelos y características organizados por dispositivo.</p><span class="status pending">Fichas en preparación</span>
-  </article>
- </div>
- <p class="note">Catálogo inicial: no representa todos los modelos disponibles ni confirma existencias comerciales.</p>
-</section>
-
-<section id="comparador">
- <div class="section-head">
-  <div><h2>Comparador de dispositivos</h2><p class="sub">Introduce las características que quieras poner frente a frente.</p></div>
+  <small>INFORMACIÓN Y DATOS</small>
+  <h2>Monitor España</h2>
+  <p>Un espacio para seguir la actualidad normativa y consultar cálculos orientativos.</p>
  </div>
  <div class="two">
-  <div class="card">
-   <h3>Dispositivo A</h3>
-   <label for="deviceA">Nombre o modelo</label><input id="deviceA" placeholder="Ej. Modelo A">
-   <label for="specA">Características</label><input id="specA" placeholder="Batería, tamaño, capacidad...">
+  <div class="panel">
+   <h3>Calculadora orientativa</h3>
+   <p style="color:#777;font-size:13px;line-height:1.5">Introduce una cantidad y un porcentaje para realizar una operación matemática. No representa una liquidación fiscal ni sustituye la normativa vigente.</p>
+   <label>Importe (€)</label>
+   <input type="number" id="amount" min="0" step="0.01" placeholder="Ej. 100">
+   <label>Porcentaje (%)</label>
+   <input type="number" id="percent" min="0" step="0.01" placeholder="Ej. 21">
+   <button class="btn" style="margin-top:15px" onclick="calculate()">Calcular</button>
+   <div class="result" id="calcResult">—</div>
   </div>
-  <div class="card">
-   <h3>Dispositivo B</h3>
-   <label for="deviceB">Nombre o modelo</label><input id="deviceB" placeholder="Ej. Modelo B">
-   <label for="specB">Características</label><input id="specB" placeholder="Batería, tamaño, capacidad...">
+  <div class="panel">
+   <h3>Fuentes oficiales</h3>
+   <p style="color:#777;font-size:13px;line-height:1.6">Consulta directamente las publicaciones oficiales para comprobar cambios legales, impuestos y disposiciones aplicables.</p>
+   <p><a href="https://www.boe.es/" target="_blank" rel="noopener">Boletín Oficial del Estado ↗</a></p>
+   <p><a href="https://sede.agenciatributaria.gob.es/" target="_blank" rel="noopener">Agencia Tributaria ↗</a></p>
+   <p><a href="https://www.sanidad.gob.es/" target="_blank" rel="noopener">Ministerio de Sanidad ↗</a></p>
+   <div class="notice">Las novedades normativas se incorporarán indicando su fecha y fuente. No se muestran cifras de recaudación sin una fuente verificable.</div>
   </div>
  </div>
- <button class="btn" onclick="compareDevices()">Comparar modelos</button>
- <div class="card hidden" id="compareResult" style="margin-top:15px"></div>
- <p class="note">El comparador organiza los datos introducidos. No genera puntuaciones ni recomendaciones automáticas.</p>
 </section>
 
-<section id="resistencias">
+<section class="wrap" id="sobre">
  <div class="section-head">
-  <div><h2>Cartuchos y resistencias</h2><p class="sub">Una sección dedicada a consultar los recambios adecuados para cada modelo.</p></div>
+  <small>EL PROYECTO</small>
+  <h2>Sobre VVape Revisiones</h2>
  </div>
- <div class="grid">
-  <article class="card"><div class="brand">Recambios</div><h3>Cartuchos</h3><p>Referencia exacta, capacidad y dispositivos compatibles.</p><span class="status pending">En preparación</span></article>
-  <article class="card"><div class="brand">Recambios</div><h3>Resistencias</h3><p>Ohmiaje, referencia y compatibilidad contrastada.</p><span class="status pending">En preparación</span></article>
-  <article class="card"><div class="brand">Verificación</div><h3>Datos fiables</h3><p>Las compatibilidades se comprobarán con documentación del fabricante.</p><span class="status">Criterio editorial</span></article>
- </div>
-</section>
-
-<section>
- <div class="section-head">
-  <div><h2>Mi criterio de revisión</h2><p class="sub">Cada análisis tendrá en cuenta distintos aspectos técnicos.</p></div>
- </div>
- <div class="card">
-  <div class="table-wrap">
-   <table>
-    <thead><tr><th>Aspecto</th><th>Qué se analiza</th><th>Estado</th></tr></thead>
-    <tbody>
-     <tr><td>Construcción</td><td>Acabados y materiales.</td><td><span class="status pending">Pendiente de prueba</span></td></tr>
-     <tr><td>Batería</td><td>Capacidad declarada y autonomía observada.</td><td><span class="status pending">Pendiente de prueba</span></td></tr>
-     <tr><td>Facilidad de uso</td><td>Controles, ajustes y mantenimiento.</td><td><span class="status pending">Pendiente de prueba</span></td></tr>
-     <tr><td>Recambios</td><td>Referencias y compatibilidades.</td><td><span class="status pending">Pendiente de verificar</span></td></tr>
-     <tr><td>Relación calidad/precio</td><td>Valoración editorial razonada.</td><td><span class="status pending">Pendiente de análisis</span></td></tr>
-    </tbody>
-   </table>
-  </div>
-  <p class="note">Las puntuaciones personales se publicarán cuando exista una prueba real. Las especificaciones del fabricante se distinguirán de la experiencia de uso.</p>
+ <div class="panel">
+  <h3>Jorge Ventura · VVape Revisiones</h3>
+  <p style="color:#706773;line-height:1.8">Este proyecto nace para reunir información técnica sobre dispositivos, comparar características y explicar de forma clara las diferencias entre modelos. Las fichas técnicas se contrastan con documentación de fabricantes. Las opiniones y puntuaciones personales se identificarán como tales y solo se publicarán cuando haya una revisión real.</p>
+  <p style="font-size:12px;color:#9a8b94">Contenido dirigido exclusivamente a personas adultas. La nicotina es adictiva. Este sitio tiene finalidad informativa y no promueve el consumo.</p>
  </div>
 </section>
-
-<section id="monitor">
- <div class="section-head">
-  <div><h2>Monitor España</h2><p class="sub">Fiscalidad, normativa y actualidad del sector.</p></div>
- </div>
- <div class="warning"><strong>Transparencia:</strong> no se mostrará una cifra de recaudación como oficial si no existe una fuente pública que la respalde. Los datos se actualizarán cuando puedan contrastarse.</div>
- <div class="two" style="margin-top:16px">
-  <div class="card">
-   <div class="brand">Seguimiento fiscal</div><h3>Recaudación del sector</h3>
-   <div class="stat">Pendiente de dato oficial</div>
-   <p class="note">Se incorporarán cifras con su periodo, fuente y fecha de publicación. No es un contador oficial en tiempo real.</p>
-  </div>
-  <div class="card">
-   <div class="brand">Herramienta informativa</div><h3>Calculadora</h3>
-   <label for="baseAmount">Importe de referencia (€)</label>
-   <input id="baseAmount" type="number" min="0" step="0.01" placeholder="Introduce un importe">
-   <label for="taxRate">Tipo aplicado (%)</label>
-   <input id="taxRate" type="number" min="0" step="0.01" placeholder="Introduce un porcentaje">
-   <button class="btn" onclick="calculateTax()">Calcular</button>
-   <div class="stat" id="taxResult">—</div>
-   <p class="note">Resultado matemático orientativo. Comprueba siempre qué tipo legal corresponde a tu caso.</p>
-  </div>
- </div>
- <div class="card" style="margin-top:16px">
-  <h3>Fuentes oficiales</h3>
-  <p>Consulta las publicaciones originales para conocer las últimas novedades.</p>
-  <ul>
-   <li><a href="https://www.boe.es/" target="_blank" rel="noopener">Boletín Oficial del Estado (BOE)</a></li>
-   <li><a href="https://sede.agenciatributaria.gob.es/" target="_blank" rel="noopener">Agencia Tributaria</a></li>
-   <li><a href="https://www.sanidad.gob.es/" target="_blank" rel="noopener">Ministerio de Sanidad</a></li>
-  </ul>
- </div>
-</section>
-
-<section>
- <div class="warning">
-  <strong>18+ · Aviso importante:</strong> contenido dirigido exclusivamente a personas adultas. Los productos de vapeo pueden contener nicotina, una sustancia adictiva. Esta web ofrece información técnica y editorial, no anima a empezar a consumir nicotina ni presenta estos productos como inocuos. Si no consumes nicotina, no empieces.
- </div>
-</section>
-
-</main>
 
 <footer>
  <div class="logo">JORGE VENTURA <span>· VVAPE REVISIONES</span></div>
- <p>Información, análisis y opinión independiente para adultos.</p>
- <p>Las marcas y nombres de productos pertenecen a sus respectivos titulares. Este proyecto no implica afiliación ni patrocinio por su parte.</p>
- <p>© <span id="year"></span> Jorge Ventura · VVape Revisiones</p>
+ <p>Información técnica y revisiones independientes para adultos.</p>
+ <p>© 2026 Jorge Ventura · VVape Revisiones</p>
 </footer>
 
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+ <div class="modal-card">
+  <button class="close" onclick="closeModal()">×</button>
+  <div id="modalContent"></div>
+ </div>
+</div>
+
 <script>
-document.querySelectorAll('#brandFilters button').forEach(button=>{
- button.addEventListener('click',()=>{
-  document.querySelectorAll('#brandFilters button').forEach(b=>b.classList.remove('active'));
-  button.classList.add('active');
-  const brand=button.dataset.brand;
-  document.querySelectorAll('.device').forEach(card=>{
-   card.style.display=(brand==='Todas'||card.dataset.brand===brand)?'block':'none';
-  });
- });
-});
-
-function escapeHTML(value){
- return value.replace(/[&<>"']/g,char=>({
-  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
- }[char]));
-}
-
-function compareDevices(){
- const a=document.getElementById('deviceA').value.trim()||'Dispositivo A';
- const b=document.getElementById('deviceB').value.trim()||'Dispositivo B';
- const sa=document.getElementById('specA').value.trim()||'Sin datos introducidos';
- const sb=document.getElementById('specB').value.trim()||'Sin datos introducidos';
- const result=document.getElementById('compareResult');
- result.classList.remove('hidden');
- result.innerHTML='<h3>Comparación</h3><div class="two"><div><strong>'+escapeHTML(a)+'</strong><p>'+escapeHTML(sa)+'</p></div><div><strong>'+escapeHTML(b)+'</strong><p>'+escapeHTML(sb)+'</p></div></div>';
-}
-
-function calculateTax(){
- const amount=parseFloat(document.getElementById('baseAmount').value);
- const rate=parseFloat(document.getElementById('taxRate').value);
- const output=document.getElementById('taxResult');
- if(!Number.isFinite(amount)||!Number.isFinite(rate)||amount<0||rate<0){
-  output.textContent='Introduce valores válidos';return;
+const products=[
+ {
+ id:"xros6",brand:"Vaporesso",name:"XROS 6",type:"Pod system",
+ image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_6-color-pc.webp",
+ battery:"1800 mAh",power:"Hasta 30 W",capacity:"2 ml (TPD) / 3 ml",
+ size:"122 × 24,5 × 14,5 mm",weight:"65 g",
+ pods:"Plataforma de pods XROS. La ficha oficial incluye pods de 0,6 Ω y 0,8 Ω.",
+ features:"Pantalla TFT de 0,88 pulgadas, carga USB-C, COREX 3.0, SSS 2.0 y flujo de aire ajustable.",
+ review:"Pendiente de prueba personal",
+ source:"https://www.vaporesso.com/series-product/xros-series/xros6",
+ compatibility:"La documentación oficial de Vaporesso indica compatibilidad con la familia de pods XROS. Comprueba la resistencia y capacidad de la versión disponible en tu mercado."
+ },
+ {
+ id:"xros6mini",brand:"Vaporesso",name:"XROS 6 Mini",type:"Pod system",
+ image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_6_mini-colors.webp",
+ battery:"1600 mAh",power:"Hasta 30 W",capacity:"2 ml (TPD) / 3 ml",
+ size:"110,7 × 24,55 × 14,65 mm",weight:"55,2 g",
+ pods:"Plataforma de pods XROS. La ficha oficial indica pod de 0,6 Ω incluido.",
+ features:"Indicador LED, carga USB-C, COREX 3.0, SSS 2.0 y flujo de aire ajustable.",
+ review:"Pendiente de prueba personal",
+ source:"https://www.vaporesso.com/series-product/xros-series/xros6-mini",
+ compatibility:"La documentación oficial de Vaporesso indica compatibilidad con la familia de pods XROS. Comprueba la resistencia y capacidad de la versión disponible en tu mercado."
  }
- output.textContent=(amount*rate/100).toLocaleString('es-ES',{
-  style:'currency',currency:'EUR'
- });
+];
+let activeBrand="Todos";
+
+function renderProducts(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const filtered=products.filter(p=>
+  (activeBrand==="Todos"||p.brand===activeBrand)&&
+  (p.name+" "+p.brand+" "+p.type).toLowerCase().includes(q)
+ );
+ document.getElementById("products").innerHTML=filtered.length?filtered.map(p=>`
+ <article class="product">
+  <div class="product-image"><img src="${p.image}" alt="${p.brand} ${p.name}" loading="lazy"></div>
+  <div class="product-body">
+   <span class="tag">${p.brand} · ${p.type}</span>
+   <h3>${p.name}</h3>
+   <p>${p.features}</p>
+   <div class="specs"><span>${p.battery}</span><span>${p.power}</span><span>${p.capacity}</span></div>
+   <button class="btn" onclick="showProduct('${p.id}')">Ver ficha completa</button>
+   <div class="status">Valoración: ${p.review}</div>
+  </div>
+ </article>`).join(""):`<div class="notice">No hay fichas disponibles con ese filtro todavía. Estamos ampliando el catálogo.</div>`;
 }
-document.getElementById('year').textContent=new Date().getFullYear();
+
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{
+ document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));
+ b.classList.add("active");activeBrand=b.dataset.brand;renderProducts();
+}));
+
+function showProduct(id){
+ const p=products.find(x=>x.id===id);if(!p)return;
+ document.getElementById("modalContent").innerHTML=`
+ <span class="tag">${p.brand} · ${p.type}</span>
+ <h2>${p.name}</h2>
+ <img src="${p.image}" alt="${p.name}">
+ <h3>Especificaciones técnicas</h3>
+ <ul>
+ <li><b>Batería:</b> ${p.battery}</li>
+ <li><b>Potencia máxima:</b> ${p.power}</li>
+ <li><b>Capacidad:</b> ${p.capacity}</li>
+ <li><b>Dimensiones:</b> ${p.size}</li>
+ <li><b>Peso:</b> ${p.weight}</li>
+ </ul>
+ <hr><h3>Pods y compatibilidad</h3><p>${p.pods}</p><p>${p.compatibility}</p>
+ <hr><h3>Características</h3><p>${p.features}</p>
+ <hr><h3>Revisión de Jorge Ventura</h3><p>${p.review}. No se publican puntuaciones hasta realizar una prueba real del dispositivo.</p>
+ <p><a href="${p.source}" target="_blank" rel="noopener">Consultar ficha oficial del fabricante ↗</a></p>`;
+ document.getElementById("modal").classList.add("open");
+}
+function closeModal(){document.getElementById("modal").classList.remove("open")}
+function fillCompare(){
+ const options=products.map(p=>`<option value="${p.id}">${p.name}</option>`).join("");
+ document.getElementById("compareA").innerHTML=options;
+ document.getElementById("compareB").innerHTML=options;
+ if(products.length>1)document.getElementById("compareB").selectedIndex=1;
+}
+function compare(){
+ const a=products.find(p=>p.id===document.getElementById("compareA").value);
+ const b=products.find(p=>p.id===document.getElementById("compareB").value);
+ if(!a||!b)return;
+ const rows=[["Batería","battery"],["Potencia","power"],["Capacidad","capacity"],["Dimensiones","size"],["Peso","weight"],["Pods","pods"]];
+ document.getElementById("compareResult").innerHTML=`
+ <hr><div class="two">
+ <div><h3>${a.name}</h3>${a.image?`<img style="width:100%;height:130px;object-fit:contain" src="${a.image}">`:""}</div>
+ <div><h3>${b.name}</h3>${b.image?`<img style="width:100%;height:130px;object-fit:contain" src="${b.image}">`:""}</div>
+ </div>
+ ${rows.map(r=>`<p><b>${r[0]}</b><br>${a[r[1]]}<br>${b[r[1]]}</p>`).join("")}`;
+}
+function calculate(){
+ const amount=Number(document.getElementById("amount").value);
+ const percent=Number(document.getElementById("percent").value);
+ if(!Number.isFinite(amount)||!Number.isFinite(percent)||amount<0||percent<0){
+  document.getElementById("calcResult").textContent="Introduce valores válidos";return;
+ }
+ document.getElementById("calcResult").textContent=(amount*percent/100).toLocaleString("es-ES",{style:"currency",currency:"EUR"});
+}
+renderProducts();fillCompare();
 </script>
 </body>
 </html>
