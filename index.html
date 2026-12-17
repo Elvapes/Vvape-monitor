@@ -4,6 +4,7 @@
 
 
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -11,16 +12,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ec4899">
 <title>JORGE VENTURA · VVAPE REVISIONES</title>
-
 <style>
-:root{
- --pink:#ec4899;
- --light:#fce7f3;
- --pale:#fff7fb;
- --ink:#29232c;
- --muted:#77717c;
- --line:#f1dce8;
-}
+:root{--pink:#ec4899;--light:#fce7f3;--pale:#fff7fb;--ink:#29232c;--muted:#77717c;--line:#f1dce8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#fff}
@@ -74,16 +67,11 @@ th{color:var(--pink)}
 .modal-main-image{width:100%;height:290px;object-fit:contain;background:var(--pale);border-radius:15px;padding:12px}
 footer{background:#fff5fa;border-top:1px solid var(--line);padding:30px 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
 footer strong{color:var(--ink)}
-@media(max-width:600px){
- nav{justify-content:center}
- nav a{margin:0 5px}
- .hero{padding:35px 22px}
- .modal-content{padding:16px}
-}
+@media(max-width:600px){nav{justify-content:center}nav a{margin:0 5px}.hero{padding:35px 22px}.modal-content{padding:16px}}
 </style>
 </head>
-
 <body>
+
 <header>
 <nav>
  <div class="logo">JORGE VENTURA<span>VVAPE REVISIONES</span></div>
@@ -253,19 +241,88 @@ footer strong{color:var(--ink)}
 
 <script>
 const products = [
-/* OXVA · NeXLIM */
+
+/* ================= XLIM SERIES · OXVA ================= */
+{
+ id:"xlimpro4",name:"XLIM PRO 4",brand:"OXVA",type:"Pod System",
+ image:"https://www.oxva.com/cdn/shop/files/XLIM_PRO_4_all_colors.jpg",
+ battery:"1800 mAh",power:"5–30 W",screen:"HD color 0,98 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM ABT",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",
+ review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Su rendimiento y experiencia de uso hacen que sea uno de esos equipos que siempre quiero llevar conmigo.",
+ source:"https://www.oxva.com/pages/xlim-pro-4"
+},
+{
+ id:"xlim4",name:"XLIM 4",brand:"OXVA",type:"Pod System",
+ image:"https://api.vapeandgo.co.uk/files/product_images/oxva_46aa17659eef35.webp",
+ battery:"1600 mAh",power:"5–30 W",screen:"Anillo LED indicador",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",
+ review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Es uno de esos equipos que, por su rendimiento y comodidad, cuesta dejar de utilizar.",
+ source:"https://www.oxva.com/es/pages/xlim-4"
+},
+{
+ id:"xlim-golite",name:"XLIM GO LITE",brand:"OXVA",type:"Pod System",
+ image:"https://mojeelektronickacigareta.cz/38711/oxva-xlim-go-lite-elektronicka-cigareta-1000-mah.jpg",
+ battery:"1000 mAh",power:"5–30 W",screen:"Indicador RGB",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"8/10",flavor:"Bueno",batteryReview:"Buena",
+ review:"Una opción especialmente interesante para el uso diario, que transmite confianza por la calidad de construcción y su planteamiento práctico.",
+ source:"https://www.oxva.com/pages/products"
+},
+{
+ id:"xlimpro3",name:"XLIM PRO 3",brand:"OXVA",type:"Pod System",
+ image:"https://store.oxva.com/cdn/shop/files/all-colors-oxva-xlim-pro3-best-pod-vape-2025.jpg?v=1760187691",
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"HD 1,05 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"6/10",flavor:"Bueno",batteryReview:"Buena",
+ review:"Un dispositivo orientado al uso diario, que ofrece una construcción de calidad y transmite confianza en su funcionamiento.",
+ source:"https://www.oxva.com/pages/products"
+},
+{
+ id:"xlim3ultra",name:"XLIM 3 ULTRA",brand:"OXVA",type:"Pod System",
+ image:"https://cdn11.bigcommerce.com/s-4muzbu4fp9/images/stencil/1920x1920/products/7519/33338/OXVA_Xlim_3_Ultra_Kit__58019.1765183687.jpg?c=1&imbypass=on",
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"Táctil HD 2,2 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",
+ review:"Una opción especialmente recomendable para quienes disfrutan explorando ajustes y posibilidades del dispositivo. Es uno de los mejores equipos que he tenido la oportunidad de probar.",
+ source:"https://www.oxva.com/pages/products"
+},
+{
+ id:"xlimgo2",name:"XLIM GO 2",brand:"OXVA",type:"Pod System",
+ image:"https://ukvapescene.com/7344-large_default/oxva-xlim-go-2-pod-kit.jpg",
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"Indicador LED",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"7/10",flavor:"Bueno",batteryReview:"Buena",
+ review:"Un dispositivo adecuado para el uso cotidiano, que destaca por ofrecer una experiencia práctica y una construcción que transmite confianza.",
+ source:"https://www.oxva.com/pages/products"
+},
+{
+ id:"xlimpro2dna",name:"XLIM PRO 2 DNA",brand:"OXVA",type:"Pod System",
+ image:"https://i0.wp.com/vaporking.ae/wp-content/uploads/2025/07/OXVA-Xlim-Pro-2-DNA-Kit-30W-600x600.jpg",
+ battery:"Consultar ficha oficial",power:"Consultar ficha oficial",screen:"Pantalla a color",capacity:"Consultar ficha oficial",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"9/10",flavor:"Muy bueno",batteryReview:"Buena",
+ review:"Su electrónica DNA es uno de sus grandes atractivos. Destaca por la calidad de construcción y por incorporar una plataforma electrónica de alto nivel. Un dispositivo que me ha conquistado.",
+ source:"https://www.oxva.com/pages/products"
+},
+{
+ id:"xlim-sq-pro2",name:"XLIM SQ PRO 2",brand:"OXVA",type:"Pod System",
+ image:"https://cdn.shopify.com/s/files/1/0302/7002/9869/files/oxva-xlim-sq-pro-2-pod-vape-kit-frost-marble.webp?v=1747286883",
+ battery:"1600 mAh",power:"Hasta 30 W",screen:"Pantalla táctil",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"8/10",flavor:"Bueno",batteryReview:"Buena",
+ review:"Un dispositivo con un planteamiento diferente y bastante curioso, que destaca especialmente por su facilidad de uso.",
+ source:"https://www.oxva.com/pages/products"
+},
+
+/* ================= NEXLIM SERIES · OXVA ================= */
 {
  id:"nexlim2",name:"NeXLIM 2",brand:"OXVA",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Black_Warrior_f1f849c5-01e4-4ad5-9633-4c86fde1baa6.avif?v=1781783420",
  battery:"2000 mAh",power:"5–40 W",screen:"Color 0,85 pulgadas",capacity:"4 ml / 2 ml TPD",resistance:"0,6 Ω / 0,8 Ω",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
- rating:"7/10",flavor:"Normal",batteryReview:"Buena",review:"Me ha sorprendido gratamente el rendimiento del dispositivo y la calidad de su fabricación. Una propuesta que destaca por sus buenas sensaciones generales.",
+ rating:"7/10",flavor:"Normal",batteryReview:"Buena",
+ review:"Me ha sorprendido gratamente el rendimiento del dispositivo y la calidad de su fabricación. Una propuesta que destaca por sus buenas sensaciones generales.",
  source:"https://www.oxva.com/pages/nexlim-2"
 },
 {
  id:"nexlim2mini",name:"NeXLIM 2 Mini",brand:"OXVA",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/10_0312d038-ba8a-456e-9861-2d11f4d35fa0.avif?v=1782125727",
  battery:"Consultar ficha oficial",power:"Consultar ficha oficial",screen:"Control BOOST / ECO",capacity:"4 ml / 2 ml TPD",resistance:"Cartuchos NeXLIM",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
- rating:"7/10",flavor:"Bueno",batteryReview:"Buena",review:"Me ha sorprendido gratamente el rendimiento y la calidad de fabricación, ofreciendo una experiencia muy satisfactoria.",
+ rating:"7/10",flavor:"Bueno",batteryReview:"Buena",
+ review:"Me ha sorprendido gratamente el rendimiento y la calidad de fabricación, ofreciendo una experiencia muy satisfactoria.",
  source:"https://www.oxva.com/pages/nexlim-2"
 },
 {
@@ -280,84 +337,28 @@ const products = [
  image:"https://juicesauzdistribution.com/cdn/shop/files/Group_65f751e9-6533-417f-9d5b-43778e0bcb2d.jpg?v=1753458533&width=1080",
  battery:"1500 mAh",power:"Consultar ficha oficial",screen:"Pantalla a color",capacity:"4 ml / 2 ml TPD",resistance:"0,6 / 0,8 / 1,2 Ω",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
  rating:"Valoración pendiente",review:"Valoración personal pendiente de completar.",
- source:"https://www.oxva.com/pages/products?id=2"
+ source:"https://www.oxva.com/pages/products"
 },
 
-/* OXVA · VPRIME */
+/* ================= VPRIME SERIES · OXVA ================= */
 {
  id:"vprime2",name:"VPRIME 2",brand:"OXVA",type:"Pod Mod",
  image:"https://www.smokefactory.sk/sites/default/files/styles/detail/public/produkty/2026-09/kit-pod-vprime-2-3400mah-oxva.jpg.webp?itok=T_x3FG_q",
  battery:"3400 mAh",power:"Hasta 60 W",screen:"Color 0,98 pulgadas",capacity:"6 ml / 2 ml TPD",resistance:"Cartuchos VPRIME",compatibility:"Cartuchos VPRIME",draw:"RDL / DL",
- rating:"9/10",flavor:"Bueno",batteryReview:"Muy buena",review:"Esta nueva generación supone una evolución destacable del conjunto, especialmente en diseño, pantalla y facilidad de uso. Una actualización que mejora notablemente la experiencia de manejo.",
+ rating:"9/10",flavor:"Bueno",batteryReview:"Muy buena",
+ review:"Esta nueva generación supone una evolución destacable del conjunto, especialmente en diseño, pantalla y facilidad de uso. Una actualización que mejora notablemente la experiencia de manejo.",
  source:"https://www.oxva.com/pages/products"
 },
 {
  id:"vprime",name:"VPRIME",brand:"OXVA",type:"Pod Mod",
  image:"https://cdn.shopify.com/s/files/1/0511/0539/8935/files/OXVA-VPRIME-DTL-VAPE-POD-KIT-ALL-COLOURS.jpg?v=1739297150",
  battery:"Consultar ficha oficial",power:"Hasta 60 W",screen:"Pantalla a color",capacity:"Consultar ficha oficial",resistance:"Cartuchos VPRIME",compatibility:"Cartuchos VPRIME",draw:"RDL / DL",
- rating:"6/10",flavor:"Normal",batteryReview:"Buena",review:"Se trata de un kit bastante completo, aunque considero que su ergonomía es un aspecto que podría mejorarse para conseguir una experiencia de uso más cómoda.",
+ rating:"6/10",flavor:"Normal",batteryReview:"Buena",
+ review:"Se trata de un kit bastante completo, aunque considero que su ergonomía es un aspecto que podría mejorarse para conseguir una experiencia de uso más cómoda.",
  source:"https://www.oxva.com/pages/products"
 },
 
-/* OXVA · XLIM */
-{
- id:"xlimpro4",name:"XLIM PRO 4",brand:"OXVA",type:"Pod System",
- image:"https://www.oxva.com/cdn/shop/files/XLIM_PRO_4_all_colors.jpg",
- battery:"1800 mAh",power:"Hasta 30 W",screen:"Consultar ficha oficial",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
- rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Su rendimiento y experiencia de uso hacen que sea uno de esos equipos que siempre quiero llevar conmigo.",
- source:"https://www.oxva.com/pages/products"
-},
-{
- id:"xlim4",name:"XLIM 4",brand:"OXVA",type:"Pod System",
- image:"https://api.vapeandgo.co.uk/files/product_images/oxva_46aa17659eef35.webp",
- battery:"1600 mAh",power:"Hasta 30 W",screen:"Anillo LED indicador",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
- rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Es uno de esos equipos que, por su rendimiento y comodidad, cuesta dejar de utilizar.",
- source:"https://www.oxva.com/pages/products"
-},
-{
- id:"xlim golite",name:"XLIM GO LITE",brand:"OXVA",type:"Pod System",
- image:"https://mojeelektronickacigareta.cz/38711/oxva-xlim-go-lite-elektronicka-cigareta-1000-mah.jpg",
- battery:"1000 mAh",power:"5–30 W",screen:"Indicador RGB",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
- rating:"8/10",flavor:"Bueno",batteryReview:"Buena",review:"Una opción especialmente interesante para el uso diario, que transmite confianza por la calidad de construcción y su planteamiento práctico.",
- source:"https://www.oxva.com/pages/xlim-go-lite"
-},
-{
- id:"xlimpro3",name:"XLIM PRO 3",brand:"OXVA",type:"Pod System",
- image:"https://thevapestudio.co.za/cdn/shop/files/OXVAXlimPro3PodKit.jpg?v=1766053296",
- battery:"1500 mAh",power:"Hasta 30 W",screen:"HD 1,05 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"RDL / DL",
- rating:"6/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo orientado al uso diario, que ofrece una construcción de calidad y transmite confianza en su funcionamiento.",
- source:"https://www.oxva.com/pages/products?id=2"
-},
-{
- id:"xlim3ultra",name:"XLIM 3 ULTRA",brand:"OXVA",type:"Pod System",
- image:"https://cdn11.bigcommerce.com/s-4muzbu4fp9/images/stencil/1920x1920/products/7519/33338/OXVA_Xlim_3_Ultra_Kit__58019.1765183687.jpg?c=1&imbypass=on",
- battery:"1500 mAh",power:"Hasta 30 W",screen:"Táctil HD 2,2 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
- rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Una opción especialmente recomendable para quienes disfrutan explorando ajustes y posibilidades del dispositivo. Es uno de los mejores equipos que he tenido la oportunidad de probar.",
- source:"https://www.oxva.com/pages/products?id=2"
-},
-{
- id:"xlimgo2",name:"XLIM GO 2",brand:"OXVA",type:"Pod System",
- image:"https://ukvapescene.com/7344-large_default/oxva-xlim-go-2-pod-kit.jpg",
- battery:"1500 mAh",power:"Hasta 30 W",screen:"Indicador LED",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
- rating:"7/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo adecuado para el uso cotidiano, que destaca por ofrecer una experiencia práctica y una construcción que transmite confianza.",
- source:"https://www.oxva.com/pages/products?id=2"
-},
-{
- id:"xlimpro2dna",name:"XLIM PRO 2 DNA",brand:"OXVA",type:"Pod System",
- image:"https://i0.wp.com/vaporking.ae/wp-content/uploads/2025/07/OXVA-Xlim-Pro-2-DNA-Kit-30W-600x600.jpg",
- battery:"Consultar ficha oficial",power:"Consultar ficha oficial",screen:"Pantalla a color",capacity:"Consultar ficha oficial",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
- rating:"9/10",flavor:"Muy bueno",batteryReview:"Buena",review:"Su electrónica DNA es uno de sus grandes atractivos. Destaca por la calidad de construcción y por incorporar una plataforma electrónica de alto nivel. Un dispositivo que me ha conquistado.",
- source:"https://www.oxva.com/pages/products?id=2"
-},
-{
- id:"xlim_sq_pro2",name:"XLIM SQ PRO 2",brand:"OXVA",type:"Pod System",
- image:"https://cdn.shopify.com/s/files/1/0302/7002/9869/files/oxva-xlim-sq-pro-2-pod-vape-kit-frost-marble.webp?v=1747286883",
- battery:"1600 mAh",power:"Hasta 30 W",screen:"Pantalla táctil",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
- rating:"8/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo con un planteamiento diferente y bastante curioso, que destaca especialmente por su facilidad de uso.",
- source:"https://www.oxva.com/pages/products?id=2"
-},
-
-/* VAPORESSO */
+/* ================= VAPORESSO ================= */
 {
  id:"xros6",name:"XROS 6",brand:"Vaporesso",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_6-color-pc.webp",
@@ -383,42 +384,48 @@ const products = [
  id:"xros5",name:"XROS 5",brand:"Vaporesso",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros5-colors-web.webp",
  battery:"1500 mAh",power:"Hasta 30 W",screen:"OLED 0,88 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"0,4 Ω / 0,6 Ω / 0,8 Ω / 1,0 Ω / 1,2 Ω",compatibility:"Familia de cartuchos XROS",draw:"Ambas (MTL y RDL)",
- rating:"7/10",flavor:"Bueno",batteryReview:"Normal",review:"Dispositivo completo. Destaco la facilidad de recarga y uso. Como punto mejorable, la batería. He probado cartuchos de 0,6 Ω y 0,8 Ω.",
+ rating:"7/10",flavor:"Bueno",batteryReview:"Normal",
+ review:"Dispositivo completo. Destaco la facilidad de recarga y uso. Como punto mejorable, la batería. He probado cartuchos de 0,6 Ω y 0,8 Ω.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros5"
 },
 {
  id:"xros5mini",name:"XROS 5 Mini",brand:"Vaporesso",type:"Pod System",
  image:"https://content.rozetka.com.ua/goods/images/big/549271829.jpg",
  battery:"1500 mAh",power:"Hasta 30 W",screen:"Indicador LED",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XROS",compatibility:"Familia de cartuchos XROS",draw:"Ambas (MTL y RDL)",
- rating:"8/10",flavor:"Normal",batteryReview:"Normal",review:"Dispositivo versátil y muy portable por su tamaño.",
+ rating:"8/10",flavor:"Normal",batteryReview:"Normal",
+ review:"Dispositivo versátil y muy portable por su tamaño.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros5-mini"
 },
 {
  id:"xros5nano",name:"XROS 5 Nano",brand:"Vaporesso",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros5-nano_specs_xros5-nano-colors-web-1.webp?v=1766023369",
  battery:"1600 mAh",power:"Hasta 30 W",screen:"Táctil 1,09 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"0,4 Ω / 0,6 Ω / 0,8 Ω",compatibility:"Familia de cartuchos XROS",draw:"Ambas (MTL y RDL)",
- rating:"4/10",flavor:"Normal",batteryReview:"Normal",review:"No me ha gustado tanto. Mi valoración personal es de 4 sobre 10.",
+ rating:"4/10",flavor:"Normal",batteryReview:"Normal",
+ review:"No me ha gustado tanto. Mi valoración personal es de 4 sobre 10.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros5-nano"
 },
 {
  id:"armourultra",name:"ARMOUR ULTRA",brand:"Vaporesso",type:"Kit DTL",
  image:"https://cdn.shoplightspeed.com/shops/608288/files/74383852/1652x1652x2/vaporesso-vaporesso-armour-ultra-kit.jpg",
  battery:"5500 mAh",power:"Hasta 100 W",screen:"TFT 0,96 pulgadas",capacity:"iTank T · 2 ml TPD",resistance:"GTi",compatibility:"Resistencias GTi",draw:"DL",
- rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un kit que me ha sorprendido. En su día me echaba para atrás que tuviera batería interna, pero me han sorprendido sus 5.000 mAh.",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",
+ review:"Un kit que me ha sorprendido. En su día me echaba para atrás que tuviera batería interna, pero me han sorprendido sus 5.000 mAh.",
  source:"https://www.vaporesso.com/series-product/armour-series/armour-ultra"
 },
 {
  id:"luxexrmax",name:"LUXE XR Max · 1.ª generación",brand:"Vaporesso",type:"Pod Mod",
  image:"https://gypsyvapes.com/image/data/8%20Vape%20Pens/vaporesso-luxe-xr-color--option.jpg",
  battery:"2800 mAh",power:"Hasta 80 W",screen:"OLED 0,54 pulgadas",capacity:"5 ml / 2 ml TPD",resistance:"Plataforma GTX",compatibility:"Cartuchos LUXE XR y resistencias GTX",draw:"Ambas (MTL y RDL)",
- rating:"6/10",flavor:"Bueno",batteryReview:"Normal",review:"Un aspecto que mejoraría son las filtraciones de líquido.",
+ rating:"6/10",flavor:"Bueno",batteryReview:"Normal",
+ review:"Un aspecto que mejoraría son las filtraciones de líquido.",
  source:"https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max"
 },
 {
  id:"luxexrmax2",name:"LUXE XR Max 2",brand:"Vaporesso",type:"Pod Mod",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/luxe-xr-max2-colors-web-1.webp",
  battery:"3200 mAh",power:"5–80 W",screen:"TFT 0,96 pulgadas + RGB",capacity:"5 ml / 2 ml TPD",resistance:"GTX 0,2 Ω Dual Mesh / 0,8 Ω Mesh",compatibility:"Cartuchos LUXE XR y resistencias GTX",draw:"Ambas (MTL y RDL)",
- rating:"8/10",flavor:"Bueno",batteryReview:"Muy buena",review:"Mejoras de batería, pantalla y uso.",
+ rating:"8/10",flavor:"Bueno",batteryReview:"Muy buena",
+ review:"Mejoras de batería, pantalla y uso.",
  source:"https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2"
 }
 ];
@@ -465,7 +472,8 @@ function openProduct(id){
  document.getElementById("modalBody").innerHTML=`
   <span class="tag">${p.brand} · ${p.type}</span>
   <h2>${p.name}</h2>
-  <img class="modal-main-image" src="${p.image}" alt="${p.name}" onerror="this.style.display='none'">
+  <img class="modal-main-image" src="${p.image}" alt="${p.name}"
+   onerror="this.onerror=null;this.src='https://placehold.co/600x400/fff7fb/ec4899?text=${encodeURIComponent(p.name)}'">
   <div class="specs">
    ${specs.map(s=>`
     <div class="spec"><small>${s[0]}</small><strong>${s[1]||"Pendiente"}</strong></div>
