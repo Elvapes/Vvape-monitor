@@ -3,6 +3,7 @@
 
 
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -22,238 +23,56 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- color:var(--ink);
- background:#fff;
-}
-header{
- position:sticky;
- top:0;
- z-index:10;
- background:#ffffffed;
- backdrop-filter:blur(12px);
- border-bottom:1px solid var(--line);
-}
-nav{
- max-width:1150px;
- margin:auto;
- padding:15px 20px;
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:15px;
- flex-wrap:wrap;
-}
+body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#fff}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{max-width:1150px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
 .logo{font-weight:900;letter-spacing:.5px}
-.logo span{
- display:block;
- color:var(--pink);
- font-size:11px;
- letter-spacing:2px;
- margin-top:4px;
-}
-nav a{
- color:var(--ink);
- text-decoration:none;
- font-size:13px;
- margin-left:12px;
-}
+.logo span{display:block;color:var(--pink);font-size:11px;letter-spacing:2px;margin-top:4px}
+nav a{color:var(--ink);text-decoration:none;font-size:13px;margin-left:12px}
 nav a:hover{color:var(--pink)}
 main{max-width:1150px;margin:auto;padding:20px}
-.hero{
- background:linear-gradient(130deg,#fff0f7,#fff 60%,#fce7f3);
- border:1px solid var(--line);
- border-radius:25px;
- padding:55px 30px;
- margin:20px 0 45px;
-}
-.eyebrow{
- color:var(--pink);
- font-size:12px;
- font-weight:bold;
- letter-spacing:2px;
-}
+.hero{background:linear-gradient(130deg,#fff0f7,#fff 60%,#fce7f3);border:1px solid var(--line);border-radius:25px;padding:55px 30px;margin:20px 0 45px}
+.eyebrow{color:var(--pink);font-size:12px;font-weight:bold;letter-spacing:2px}
 h1{font-size:clamp(34px,6vw,58px);margin:12px 0}
 h1 span{color:var(--pink)}
-.hero p{
- max-width:680px;
- line-height:1.7;
- color:#625b66;
-}
-.btn{
- display:inline-block;
- background:var(--pink);
- color:white;
- padding:12px 18px;
- border:0;
- border-radius:11px;
- text-decoration:none;
- font-weight:bold;
- cursor:pointer;
-}
-.btn.secondary{
- background:white;
- color:var(--pink);
- border:1px solid var(--line);
-}
+.hero p{max-width:680px;line-height:1.7;color:#625b66}
+.btn{display:inline-block;background:var(--pink);color:white;padding:12px 18px;border:0;border-radius:11px;text-decoration:none;font-weight:bold;cursor:pointer}
+.btn.secondary{background:white;color:var(--pink);border:1px solid var(--line)}
 section{margin:55px 0}
 .section-head{margin-bottom:22px}
 .section-head h2{font-size:29px;margin:6px 0}
 .section-head p{color:var(--muted);line-height:1.6}
-.toolbar{
- display:flex;
- gap:10px;
- flex-wrap:wrap;
- margin:20px 0;
-}
-input,select,textarea{
- padding:12px;
- border:1px solid var(--line);
- border-radius:10px;
- font:inherit;
- background:white;
-}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+input,select,textarea{padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:white}
 .toolbar input{flex:1;min-width:190px}
-.grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
- gap:19px;
-}
-.card{
- border:1px solid var(--line);
- border-radius:19px;
- overflow:hidden;
- background:white;
- transition:.2s;
-}
-.brand-divider{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--light);padding:10px 2px 12px;margin-top:8px;color:var(--pink);font-size:20px;font-weight:900;letter-spacing:1px}.brand-divider small{font-size:12px;color:var(--muted);font-weight:normal;letter-spacing:0}
-.card:hover{
- transform:translateY(-3px);
- box-shadow:0 12px 30px #ec48991a;
-}
-.card-image{
- height:230px;
- background:var(--pale);
- display:flex;
- align-items:center;
- justify-content:center;
- padding:12px;
-}
-.card img{
- width:100%;
- height:100%;
- object-fit:contain;
-}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:19px}
+.card{border:1px solid var(--line);border-radius:19px;overflow:hidden;background:white;transition:.2s}
+.brand-divider{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--light);padding:10px 2px 12px;margin-top:8px;color:var(--pink);font-size:20px;font-weight:900;letter-spacing:1px}
+.brand-divider small{font-size:12px;color:var(--muted);font-weight:normal;letter-spacing:0}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #ec48991a}
+.card-image{height:230px;background:var(--pale);display:flex;align-items:center;justify-content:center;padding:12px}
+.card img{width:100%;height:100%;object-fit:contain}
 .card-body{padding:18px}
-.tag{
- display:inline-block;
- background:var(--light);
- color:#b42372;
- border-radius:30px;
- padding:6px 10px;
- font-size:11px;
- font-weight:bold;
-}
+.tag{display:inline-block;background:var(--light);color:#b42372;border-radius:30px;padding:6px 10px;font-size:11px;font-weight:bold}
 .card h3{margin:12px 0 6px}
-.card p{
- color:var(--muted);
- font-size:14px;
- line-height:1.5;
-}
-.rating{
- color:#b42372;
- font-weight:bold;
- font-size:18px;
-}
-.panel{
- border:1px solid var(--line);
- border-radius:18px;
- padding:22px;
- background:white;
-}
-.specs{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
- gap:10px;
- margin:18px 0;
-}
-.spec{
- background:var(--pale);
- padding:13px;
- border-radius:12px;
-}
-.spec small{
- display:block;
- color:var(--muted);
- margin-bottom:5px;
-}
+.card p{color:var(--muted);font-size:14px;line-height:1.5}
+.rating{color:#b42372;font-weight:bold;font-size:18px}
+.panel{border:1px solid var(--line);border-radius:18px;padding:22px;background:white}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:18px 0}
+.spec{background:var(--pale);padding:13px;border-radius:12px}
+.spec small{display:block;color:var(--muted);margin-bottom:5px}
 .spec strong{font-size:14px}
-.review{
- background:#fff5fa;
- border:1px solid var(--line);
- border-radius:15px;
- padding:18px;
- margin-top:15px;
- line-height:1.7;
-}
-.note{
- background:var(--pale);
- border-left:3px solid var(--pink);
- padding:15px;
- border-radius:8px;
- line-height:1.6;
-}
+.review{background:#fff5fa;border:1px solid var(--line);border-radius:15px;padding:18px;margin-top:15px;line-height:1.7}
+.note{background:var(--pale);border-left:3px solid var(--pink);padding:15px;border-radius:8px;line-height:1.6}
 table{width:100%;border-collapse:collapse;font-size:14px}
-td,th{
- text-align:left;
- padding:12px;
- border-bottom:1px solid var(--line);
-}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--line)}
 th{color:var(--pink)}
 .source{color:#b42372}
-.modal{
- display:none;
- position:fixed;
- inset:0;
- background:#17121acc;
- z-index:20;
- overflow:auto;
- padding:15px;
-}
-.modal-content{
- max-width:780px;
- margin:25px auto;
- background:white;
- border-radius:20px;
- padding:24px;
-}
-.close{
- float:right;
- border:0;
- background:var(--light);
- padding:9px 13px;
- border-radius:9px;
- cursor:pointer;
-}
-.modal-main-image{
- width:100%;
- height:290px;
- object-fit:contain;
- background:var(--pale);
- border-radius:15px;
- padding:12px;
-}
-footer{
- background:#fff5fa;
- border-top:1px solid var(--line);
- padding:30px 20px;
- text-align:center;
- color:var(--muted);
- font-size:13px;
- line-height:1.8;
-}
+.modal{display:none;position:fixed;inset:0;background:#17121acc;z-index:20;overflow:auto;padding:15px}
+.modal-content{max-width:780px;margin:25px auto;background:white;border-radius:20px;padding:24px}
+.close{float:right;border:0;background:var(--light);padding:9px 13px;border-radius:9px;cursor:pointer}
+.modal-main-image{width:100%;height:290px;object-fit:contain;background:var(--pale);border-radius:15px;padding:12px}
+footer{background:#fff5fa;border-top:1px solid var(--line);padding:30px 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
 footer strong{color:var(--ink)}
 @media(max-width:600px){
  nav{justify-content:center}
@@ -265,13 +84,9 @@ footer strong{color:var(--ink)}
 </head>
 
 <body>
-
 <header>
 <nav>
- <div class="logo">
-  JORGE VENTURA
-  <span>VVAPE REVISIONES</span>
- </div>
+ <div class="logo">JORGE VENTURA<span>VVAPE REVISIONES</span></div>
  <div>
   <a href="#inicio">Inicio</a>
   <a href="#dispositivos">Dispositivos</a>
@@ -283,15 +98,10 @@ footer strong{color:var(--ink)}
 </header>
 
 <main>
-
 <section class="hero" id="inicio">
  <div class="eyebrow">ANÁLISIS · TECNOLOGÍA · OPINIÓN</div>
  <h1>JORGE VENTURA<br><span>VVAPE REVISIONES</span></h1>
- <p>
-  Un espacio independiente dedicado al análisis de dispositivos,
-  características técnicas, compatibilidades y opiniones personales.
-  Información clara y valoraciones basadas en experiencias reales.
- </p>
+ <p>Un espacio independiente dedicado al análisis de dispositivos, características técnicas, compatibilidades y opiniones personales. Información clara y valoraciones basadas en experiencias reales.</p>
  <a class="btn" href="#dispositivos">Explorar dispositivos</a>
  <a class="btn secondary" href="#monitor">Monitor España</a>
 </section>
@@ -302,18 +112,13 @@ footer strong{color:var(--ink)}
   <h2>Dispositivos</h2>
   <p>Descubre los dispositivos, sus características y mi valoración personal.</p>
  </div>
-
  <div class="toolbar">
-  <input id="search" type="search"
-   placeholder="Buscar dispositivo..."
-   oninput="renderProducts()">
-
+  <input id="search" type="search" placeholder="Buscar dispositivo..." oninput="renderProducts()">
   <select id="brand" onchange="renderProducts()">
    <option value="">Todas las marcas</option>
    <option value="OXVA">OXVA</option>
-  <option value="Vaporesso">Vaporesso</option>
+   <option value="Vaporesso">Vaporesso</option>
   </select>
-
   <select id="type" onchange="renderProducts()">
    <option value="">Todos los tipos</option>
    <option value="Pod System">Pod System</option>
@@ -321,14 +126,8 @@ footer strong{color:var(--ink)}
    <option value="Pod Mod">Pod Mod</option>
   </select>
  </div>
-
  <div class="grid" id="productGrid"></div>
-
- <p class="note">
-  Las especificaciones del fabricante y las opiniones personales
-  se presentan por separado. Las imágenes pueden mostrar acabados
-  comerciales de distintos mercados.
- </p>
+ <p class="note">Las especificaciones del fabricante y las opiniones personales se presentan por separado. Las imágenes pueden mostrar acabados comerciales de distintos mercados.</p>
 </section>
 
 <section id="comparador">
@@ -337,7 +136,6 @@ footer strong{color:var(--ink)}
   <h2>Comparador de dispositivos</h2>
   <p>Selecciona dos modelos para consultar sus diferencias.</p>
  </div>
-
  <div class="panel">
   <div class="toolbar">
    <select id="compareA"></select>
@@ -354,7 +152,6 @@ footer strong{color:var(--ink)}
   <h2>Compatibilidad</h2>
   <p>Consulta las familias de cartuchos y resistencias.</p>
  </div>
-
  <div class="grid">
   <div class="panel">
    <h3>Familia XLIM · OXVA</h3>
@@ -373,26 +170,18 @@ footer strong{color:var(--ink)}
   </div>
   <div class="panel">
    <h3>Familia XROS</h3>
-   <p>Los dispositivos XROS utilizan cartuchos de la familia XROS.
-   Comprueba siempre el ohmiaje y la versión del cartucho.</p>
-   <a class="source" href="https://www.vaporesso.com/series-product/xros-series/xros5"
-    target="_blank" rel="noopener">Información oficial XROS</a>
+   <p>Los dispositivos XROS utilizan cartuchos de la familia XROS. Comprueba siempre el ohmiaje y la versión del cartucho.</p>
+   <a class="source" href="https://www.vaporesso.com/series-product/xros-series/xros5" target="_blank" rel="noopener">Información oficial XROS</a>
   </div>
-
   <div class="panel">
    <h3>Familia LUXE XR</h3>
-   <p>Los LUXE XR Max utilizan la plataforma GTX y cartuchos LUXE XR.
-   Existen configuraciones MTL y DTL.</p>
-   <a class="source" href="https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2"
-    target="_blank" rel="noopener">Información oficial LUXE XR</a>
+   <p>Los LUXE XR Max utilizan la plataforma GTX y cartuchos LUXE XR. Existen configuraciones MTL y DTL.</p>
+   <a class="source" href="https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2" target="_blank" rel="noopener">Información oficial LUXE XR</a>
   </div>
-
   <div class="panel">
    <h3>ARMOUR ULTRA</h3>
-   <p>Utiliza el iTank T y resistencias GTi. No confundir las
-   plataformas GTi y GTX.</p>
-   <a class="source" href="https://www.vaporesso.com/series-product/armour-series/armour-ultra"
-    target="_blank" rel="noopener">Información oficial ARMOUR</a>
+   <p>Utiliza el iTank T y resistencias GTi. No confundir las plataformas GTi y GTX.</p>
+   <a class="source" href="https://www.vaporesso.com/series-product/armour-series/armour-ultra" target="_blank" rel="noopener">Información oficial ARMOUR</a>
   </div>
  </div>
 </section>
@@ -402,7 +191,6 @@ footer strong{color:var(--ink)}
   <div class="eyebrow">CRITERIO EDITORIAL</div>
   <h2>Mi criterio de revisión</h2>
  </div>
-
  <div class="panel">
   <table>
    <tr><th>Aspecto</th><th>Qué se analiza</th></tr>
@@ -421,29 +209,23 @@ footer strong{color:var(--ink)}
   <h2>Monitor España</h2>
   <p>Seguimiento informativo de fiscalidad y normativa del sector.</p>
  </div>
-
  <div class="grid">
   <div class="panel">
    <h3>Normativa y fiscalidad</h3>
-   <p>Consulta las publicaciones oficiales y las novedades
-   legislativas relacionadas con el sector.</p>
+   <p>Consulta las publicaciones oficiales y las novedades legislativas relacionadas con el sector.</p>
   </div>
-
   <div class="panel">
    <h3>Calculadora orientativa</h3>
    <p>Calcula un porcentaje sobre una cantidad.</p>
-
    <div class="toolbar">
     <input id="amount" type="number" min="0" placeholder="Importe (€)">
     <input id="rate" type="number" min="0" placeholder="Porcentaje (%)">
     <button class="btn" onclick="calculate()">Calcular</button>
    </div>
-
    <strong id="calcResult">—</strong>
    <p><small>Operación matemática orientativa, no determina el impuesto legal aplicable.</small></p>
   </div>
  </div>
-
  <div class="panel" style="margin-top:15px">
   <h3>Fuentes oficiales</h3>
   <p><a class="source" href="https://www.boe.es/" target="_blank" rel="noopener">Boletín Oficial del Estado (BOE)</a></p>
@@ -451,7 +233,6 @@ footer strong{color:var(--ink)}
   <p><a class="source" href="https://www.sanidad.gob.es/" target="_blank" rel="noopener">Ministerio de Sanidad</a></p>
  </div>
 </section>
-
 </main>
 
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
@@ -465,31 +246,27 @@ footer strong{color:var(--ink)}
  <strong>JORGE VENTURA · VVAPE REVISIONES</strong><br>
  Información técnica y opinión independiente.<br>
  Proyecto informativo dirigido exclusivamente a personas adultas.<br>
- Los productos de vapeo pueden contener nicotina, una sustancia adictiva.
- Si no consumes nicotina, no empieces.<br>
- Las marcas y nombres pertenecen a sus respectivos titulares.
- Este proyecto no implica afiliación ni patrocinio.<br>
+ Los productos de vapeo pueden contener nicotina, una sustancia adictiva. Si no consumes nicotina, no empieces.<br>
+ Las marcas y nombres pertenecen a sus respectivos titulares. Este proyecto no implica afiliación ni patrocinio.<br>
  © Jorge Ventura · VVape Revisiones
 </footer>
 
 <script>
 const products = [
-
-
-/* ========================= OXVA · NeXLIM ========================= */
+/* OXVA · NeXLIM */
 {
  id:"nexlim2",name:"NeXLIM 2",brand:"OXVA",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Black_Warrior_f1f849c5-01e4-4ad5-9633-4c86fde1baa6.avif?v=1781783420",
  battery:"2000 mAh",power:"5–40 W",screen:"Color 0,85 pulgadas",capacity:"4 ml / 2 ml TPD",resistance:"0,6 Ω / 0,8 Ω",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
  rating:"7/10",flavor:"Normal",batteryReview:"Buena",review:"Me ha sorprendido gratamente el rendimiento del dispositivo y la calidad de su fabricación. Una propuesta que destaca por sus buenas sensaciones generales.",
- source:"https://www.oxva.com/pages/nexlim-2",opinion:"Me ha sorprendido gratamente el rendimiento del dispositivo y la calidad de su fabricación."
+ source:"https://www.oxva.com/pages/nexlim-2"
 },
 {
  id:"nexlim2mini",name:"NeXLIM 2 Mini",brand:"OXVA",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/10_0312d038-ba8a-456e-9861-2d11f4d35fa0.avif?v=1782125727",
  battery:"Consultar ficha oficial",power:"Consultar ficha oficial",screen:"Control BOOST / ECO",capacity:"4 ml / 2 ml TPD",resistance:"Cartuchos NeXLIM",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
  rating:"7/10",flavor:"Bueno",batteryReview:"Buena",review:"Me ha sorprendido gratamente el rendimiento y la calidad de fabricación, ofreciendo una experiencia muy satisfactoria.",
- source:"https://www.oxva.com/pages/nexlim-2",opinion:"Me ha sorprendido gratamente el rendimiento y la calidad de fabricación, ofreciendo una experiencia muy satisfactoria."
+ source:"https://www.oxva.com/pages/nexlim-2"
 },
 {
  id:"nexlimgo",name:"NeXLIM GO",brand:"OXVA",type:"Pod System",
@@ -505,288 +282,161 @@ const products = [
  rating:"Valoración pendiente",review:"Valoración personal pendiente de completar.",
  source:"https://www.oxva.com/pages/products?id=2"
 },
-/* ========================= OXVA · VPRIME ========================= */
+
+/* OXVA · VPRIME */
 {
  id:"vprime2",name:"VPRIME 2",brand:"OXVA",type:"Pod Mod",
  image:"https://www.smokefactory.sk/sites/default/files/styles/detail/public/produkty/2026-09/kit-pod-vprime-2-3400mah-oxva.jpg.webp?itok=T_x3FG_q",
  battery:"3400 mAh",power:"Hasta 60 W",screen:"Color 0,98 pulgadas",capacity:"6 ml / 2 ml TPD",resistance:"Cartuchos VPRIME",compatibility:"Cartuchos VPRIME",draw:"RDL / DL",
  rating:"9/10",flavor:"Bueno",batteryReview:"Muy buena",review:"Esta nueva generación supone una evolución destacable del conjunto, especialmente en diseño, pantalla y facilidad de uso. Una actualización que mejora notablemente la experiencia de manejo.",
- source:"https://www.oxva.com/pages/products",opinion:"Esta nueva generación supone una evolución destacable del conjunto, especialmente en diseño, pantalla y facilidad de uso."
+ source:"https://www.oxva.com/pages/products"
 },
 {
  id:"vprime",name:"VPRIME",brand:"OXVA",type:"Pod Mod",
  image:"https://cdn.shopify.com/s/files/1/0511/0539/8935/files/OXVA-VPRIME-DTL-VAPE-POD-KIT-ALL-COLOURS.jpg?v=1739297150",
  battery:"Consultar ficha oficial",power:"Hasta 60 W",screen:"Pantalla a color",capacity:"Consultar ficha oficial",resistance:"Cartuchos VPRIME",compatibility:"Cartuchos VPRIME",draw:"RDL / DL",
  rating:"6/10",flavor:"Normal",batteryReview:"Buena",review:"Se trata de un kit bastante completo, aunque considero que su ergonomía es un aspecto que podría mejorarse para conseguir una experiencia de uso más cómoda.",
- source:"https://www.oxva.com/pages/products",opinion:"Se trata de un kit bastante completo, aunque considero que su ergonomía es un aspecto que podría mejorarse para conseguir una experiencia de uso más cómoda."
+ source:"https://www.oxva.com/pages/products"
 },
-/* ========================= OXVA · XLIM ========================= */
+
+/* OXVA · XLIM */
 {
  id:"xlimpro4",name:"XLIM PRO 4",brand:"OXVA",type:"Pod System",
  image:"https://www.oxva.com/cdn/shop/files/XLIM_PRO_4_all_colors.jpg",
  battery:"1800 mAh",power:"Hasta 30 W",screen:"Consultar ficha oficial",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Su rendimiento y experiencia de uso hacen que sea uno de esos equipos que siempre quiero llevar conmigo.",
- source:"https://www.oxva.com/pages/products",opinion:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Su rendimiento y experiencia de uso hacen que sea uno de esos equipos que siempre quiero llevar conmigo."
+ source:"https://www.oxva.com/pages/products"
 },
 {
  id:"xlim4",name:"XLIM 4",brand:"OXVA",type:"Pod System",
  image:"https://api.vapeandgo.co.uk/files/product_images/oxva_46aa17659eef35.webp",
  battery:"1600 mAh",power:"Hasta 30 W",screen:"Anillo LED indicador",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Es uno de esos equipos que, por su rendimiento y comodidad, cuesta dejar de utilizar.",
- source:"https://www.oxva.com/pages/products",opinion:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Es uno de esos equipos que, por su rendimiento y comodidad, cuesta dejar de utilizar."
+ source:"https://www.oxva.com/pages/products"
 },
 {
  id:"xlim golite",name:"XLIM GO LITE",brand:"OXVA",type:"Pod System",
  image:"https://mojeelektronickacigareta.cz/38711/oxva-xlim-go-lite-elektronicka-cigareta-1000-mah.jpg",
  battery:"1000 mAh",power:"5–30 W",screen:"Indicador RGB",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"8/10",flavor:"Bueno",batteryReview:"Buena",review:"Una opción especialmente interesante para el uso diario, que transmite confianza por la calidad de construcción y su planteamiento práctico.",
- source:"https://www.oxva.com/pages/xlim-go-lite",opinion:"Una opción especialmente interesante para el uso diario, que transmite confianza por la calidad de construcción y su planteamiento práctico."
+ source:"https://www.oxva.com/pages/xlim-go-lite"
 },
 {
  id:"xlimpro3",name:"XLIM PRO 3",brand:"OXVA",type:"Pod System",
  image:"https://thevapestudio.co.za/cdn/shop/files/OXVAXlimPro3PodKit.jpg?v=1766053296",
  battery:"1500 mAh",power:"Hasta 30 W",screen:"HD 1,05 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"RDL / DL",
  rating:"6/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo orientado al uso diario, que ofrece una construcción de calidad y transmite confianza en su funcionamiento.",
- source:"https://www.oxva.com/pages/products?id=2",opinion:"Un dispositivo orientado al uso diario, que ofrece una construcción de calidad y transmite confianza en su funcionamiento."
+ source:"https://www.oxva.com/pages/products?id=2"
 },
 {
  id:"xlim3ultra",name:"XLIM 3 ULTRA",brand:"OXVA",type:"Pod System",
  image:"https://cdn11.bigcommerce.com/s-4muzbu4fp9/images/stencil/1920x1920/products/7519/33338/OXVA_Xlim_3_Ultra_Kit__58019.1765183687.jpg?c=1&imbypass=on",
  battery:"1500 mAh",power:"Hasta 30 W",screen:"Táctil HD 2,2 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Una opción especialmente recomendable para quienes disfrutan explorando ajustes y posibilidades del dispositivo. Es uno de los mejores equipos que he tenido la oportunidad de probar.",
- source:"https://www.oxva.com/pages/products?id=2",opinion:"Una opción especialmente recomendable para quienes disfrutan explorando ajustes y posibilidades del dispositivo. Es uno de los mejores equipos que he tenido la oportunidad de probar."
+ source:"https://www.oxva.com/pages/products?id=2"
 },
 {
  id:"xlimgo2",name:"XLIM GO 2",brand:"OXVA",type:"Pod System",
  image:"https://ukvapescene.com/7344-large_default/oxva-xlim-go-2-pod-kit.jpg",
  battery:"1500 mAh",power:"Hasta 30 W",screen:"Indicador LED",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"7/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo adecuado para el uso cotidiano, que destaca por ofrecer una experiencia práctica y una construcción que transmite confianza.",
- source:"https://www.oxva.com/pages/products?id=2",opinion:"Un dispositivo adecuado para el uso cotidiano, que destaca por ofrecer una experiencia práctica y una construcción que transmite confianza."
+ source:"https://www.oxva.com/pages/products?id=2"
 },
 {
  id:"xlimpro2dna",name:"XLIM PRO 2 DNA",brand:"OXVA",type:"Pod System",
  image:"https://i0.wp.com/vaporking.ae/wp-content/uploads/2025/07/OXVA-Xlim-Pro-2-DNA-Kit-30W-600x600.jpg",
  battery:"Consultar ficha oficial",power:"Consultar ficha oficial",screen:"Pantalla a color",capacity:"Consultar ficha oficial",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"9/10",flavor:"Muy bueno",batteryReview:"Buena",review:"Su electrónica DNA es uno de sus grandes atractivos. Destaca por la calidad de construcción y por incorporar una plataforma electrónica de alto nivel. Un dispositivo que me ha conquistado.",
- source:"https://www.oxva.com/pages/products?id=2",opinion:"Su electrónica DNA es uno de sus grandes atractivos. Destaca por la calidad de construcción y por incorporar una plataforma electrónica de alto nivel. Un dispositivo que me ha conquistado."
+ source:"https://www.oxva.com/pages/products?id=2"
 },
 {
  id:"xlim_sq_pro2",name:"XLIM SQ PRO 2",brand:"OXVA",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0302/7002/9869/files/oxva-xlim-sq-pro-2-pod-vape-kit-frost-marble.webp?v=1747286883",
  battery:"1600 mAh",power:"Hasta 30 W",screen:"Pantalla táctil",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"8/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo con un planteamiento diferente y bastante curioso, que destaca especialmente por su facilidad de uso.",
- source:"https://www.oxva.com/pages/products?id=2",opinion:"Un dispositivo con un planteamiento diferente y bastante curioso, que destaca especialmente por su facilidad de uso."
+ source:"https://www.oxva.com/pages/products?id=2"
 },
 
-/* XROS 6 */
+/* VAPORESSO */
 {
- id:"xros6",
- name:"XROS 6",
- brand:"Vaporesso",
- type:"Pod System",
+ id:"xros6",name:"XROS 6",brand:"Vaporesso",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_6-color-pc.webp",
- battery:"1800 mAh",
- power:"Hasta 30 W",
- screen:"TFT 0,88 pulgadas",
- capacity:"3 ml / 2 ml TPD",
- resistance:"Cartuchos XROS",
- compatibility:"Familia de cartuchos XROS",
- draw:"MTL / RDL",
- rating:"Valoración pendiente",
- review:"Ficha de dispositivo. Opinión personal pendiente de completar.",
+ battery:"1800 mAh",power:"Hasta 30 W",screen:"TFT 0,88 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XROS",compatibility:"Familia de cartuchos XROS",draw:"MTL / RDL",
+ rating:"Valoración pendiente",review:"Ficha de dispositivo. Opinión personal pendiente de completar.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros6"
 },
-
-/* XROS 6 MINI */
 {
- id:"xros6mini",
- name:"XROS 6 Mini",
- brand:"Vaporesso",
- type:"Pod System",
+ id:"xros6mini",name:"XROS 6 Mini",brand:"Vaporesso",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_6_mini-colors.webp",
- battery:"1600 mAh",
- power:"Hasta 30 W",
- screen:"Indicador LED",
- capacity:"3 ml / 2 ml TPD",
- resistance:"Cartuchos XROS",
- compatibility:"Familia de cartuchos XROS",
- draw:"MTL / RDL",
- rating:"Valoración pendiente",
- review:"Ficha de dispositivo. Opinión personal pendiente de completar.",
+ battery:"1600 mAh",power:"Hasta 30 W",screen:"Indicador LED",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XROS",compatibility:"Familia de cartuchos XROS",draw:"MTL / RDL",
+ rating:"Valoración pendiente",review:"Ficha de dispositivo. Opinión personal pendiente de completar.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros6-mini"
 },
-
-/* XROS PRO 2 */
 {
- id:"xrospro2",
- name:"XROS Pro 2",
- brand:"Vaporesso",
- type:"Pod System",
+ id:"xrospro2",name:"XROS Pro 2",brand:"Vaporesso",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros_pro2_colors_web.webp",
- battery:"2000 mAh",
- power:"Hasta 30 W",
- screen:"TFT 0,96 pulgadas",
- capacity:"3 ml / 2 ml TPD",
- resistance:"0,4 Ω / 0,6 Ω",
- compatibility:"Familia de cartuchos XROS",
- draw:"MTL",
- rating:"Valoración pendiente",
- review:"Ficha de dispositivo. Opinión personal pendiente de completar.",
+ battery:"2000 mAh",power:"Hasta 30 W",screen:"TFT 0,96 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"0,4 Ω / 0,6 Ω",compatibility:"Familia de cartuchos XROS",draw:"MTL",
+ rating:"Valoración pendiente",review:"Ficha de dispositivo. Opinión personal pendiente de completar.",
  source:"https://www.vaporesso.com/series-product/xros-series/xros-pro2"
 },
-
-/* XROS 5 */
 {
- id:"xros5",
- name:"XROS 5",
- brand:"Vaporesso",
- type:"Pod System",
+ id:"xros5",name:"XROS 5",brand:"Vaporesso",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros5-colors-web.webp",
- battery:"1500 mAh",
- power:"Hasta 30 W",
- screen:"OLED 0,88 pulgadas",
- capacity:"3 ml / 2 ml TPD",
- resistance:"0,4 Ω / 0,6 Ω / 0,8 Ω / 1,0 Ω / 1,2 Ω",
- compatibility:"Familia de cartuchos XROS",
- draw:"Ambas (MTL y RDL)",
- rating:"7/10",
- flavor:"Bueno",
- batteryReview:"Normal",
- review:"Dispositivo completo. Destaco la facilidad de recarga y uso. Como punto mejorable, la batería. He probado cartuchos de 0,6 Ω y 0,8 Ω.",
- source:"https://www.vaporesso.com/series-product/xros-series/xros5",
- opinion:"Dispositivo completo. La facilidad de recarga y uso es un punto fuerte; la batería, lo más mejorable."
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"OLED 0,88 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"0,4 Ω / 0,6 Ω / 0,8 Ω / 1,0 Ω / 1,2 Ω",compatibility:"Familia de cartuchos XROS",draw:"Ambas (MTL y RDL)",
+ rating:"7/10",flavor:"Bueno",batteryReview:"Normal",review:"Dispositivo completo. Destaco la facilidad de recarga y uso. Como punto mejorable, la batería. He probado cartuchos de 0,6 Ω y 0,8 Ω.",
+ source:"https://www.vaporesso.com/series-product/xros-series/xros5"
 },
-
-/* XROS 5 MINI */
 {
- id:"xros5mini",
- name:"XROS 5 Mini",
- brand:"Vaporesso",
- type:"Pod System",
+ id:"xros5mini",name:"XROS 5 Mini",brand:"Vaporesso",type:"Pod System",
  image:"https://content.rozetka.com.ua/goods/images/big/549271829.jpg",
- battery:"1500 mAh",
- power:"Hasta 30 W",
- screen:"Indicador LED",
- capacity:"3 ml / 2 ml TPD",
- resistance:"Cartuchos XROS",
- compatibility:"Familia de cartuchos XROS",
- draw:"Ambas (MTL y RDL)",
- rating:"8/10",
- flavor:"Normal",
- batteryReview:"Normal",
- review:"Dispositivo versátil y muy portable por su tamaño.",
- source:"https://www.vaporesso.com/series-product/xros-series/xros5-mini",
- opinion:"Dispositivo versátil y muy portable por su tamaño."
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"Indicador LED",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XROS",compatibility:"Familia de cartuchos XROS",draw:"Ambas (MTL y RDL)",
+ rating:"8/10",flavor:"Normal",batteryReview:"Normal",review:"Dispositivo versátil y muy portable por su tamaño.",
+ source:"https://www.vaporesso.com/series-product/xros-series/xros5-mini"
 },
-
-/* XROS 5 NANO */
 {
- id:"xros5nano",
- name:"XROS 5 Nano",
- brand:"Vaporesso",
- type:"Pod System",
-image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros5-nano_specs_xros5-nano-colors-web-1.webp?v=1766023369",
- battery:"1600 mAh",
- power:"Hasta 30 W",
- screen:"Táctil 1,09 pulgadas",
- capacity:"3 ml / 2 ml TPD",
- resistance:"0,4 Ω / 0,6 Ω / 0,8 Ω",
- compatibility:"Familia de cartuchos XROS",
- draw:"Ambas (MTL y RDL)",
- rating:"4/10",
- flavor:"Normal",
- batteryReview:"Normal",
- review:"No me ha gustado tanto. Mi valoración personal es de 4 sobre 10.",
- source:"https://www.vaporesso.com/series-product/xros-series/xros5-nano",
- opinion:"No me ha gustado tanto."
+ id:"xros5nano",name:"XROS 5 Nano",brand:"Vaporesso",type:"Pod System",
+ image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/xros5-nano_specs_xros5-nano-colors-web-1.webp?v=1766023369",
+ battery:"1600 mAh",power:"Hasta 30 W",screen:"Táctil 1,09 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"0,4 Ω / 0,6 Ω / 0,8 Ω",compatibility:"Familia de cartuchos XROS",draw:"Ambas (MTL y RDL)",
+ rating:"4/10",flavor:"Normal",batteryReview:"Normal",review:"No me ha gustado tanto. Mi valoración personal es de 4 sobre 10.",
+ source:"https://www.vaporesso.com/series-product/xros-series/xros5-nano"
 },
-
-/* ARMOUR ULTRA */
 {
- id:"armourultra",
- name:"ARMOUR ULTRA",
- brand:"Vaporesso",
- type:"Kit DTL",
+ id:"armourultra",name:"ARMOUR ULTRA",brand:"Vaporesso",type:"Kit DTL",
  image:"https://cdn.shoplightspeed.com/shops/608288/files/74383852/1652x1652x2/vaporesso-vaporesso-armour-ultra-kit.jpg",
- battery:"5500 mAh",
- power:"Hasta 100 W",
- screen:"TFT 0,96 pulgadas",
- capacity:"iTank T · 2 ml TPD",
- resistance:"GTi",
- compatibility:"Resistencias GTi",
- draw:"DL",
- rating:"10/10",
- flavor:"Muy bueno",
- batteryReview:"Muy buena",
- review:"Un kit que me ha sorprendido. En su día me echaba para atrás que tuviera batería interna, pero me han sorprendido sus 5.000 mAh.",
- source:"https://www.vaporesso.com/series-product/armour-series/armour-ultra",
- opinion:"Un kit que me ha sorprendido. En su día me echaba para atrás que tuviera batería interna, pero me han sorprendido sus 5.000 mAh."
+ battery:"5500 mAh",power:"Hasta 100 W",screen:"TFT 0,96 pulgadas",capacity:"iTank T · 2 ml TPD",resistance:"GTi",compatibility:"Resistencias GTi",draw:"DL",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un kit que me ha sorprendido. En su día me echaba para atrás que tuviera batería interna, pero me han sorprendido sus 5.000 mAh.",
+ source:"https://www.vaporesso.com/series-product/armour-series/armour-ultra"
 },
-
-/* LUXE XR MAX PRIMERA GENERACIÓN */
 {
- id:"luxexrmax",
- name:"LUXE XR Max · 1.ª generación",
- brand:"Vaporesso",
- type:"Pod Mod",
+ id:"luxexrmax",name:"LUXE XR Max · 1.ª generación",brand:"Vaporesso",type:"Pod Mod",
  image:"https://gypsyvapes.com/image/data/8%20Vape%20Pens/vaporesso-luxe-xr-color--option.jpg",
- battery:"2800 mAh",
- power:"Hasta 80 W",
- screen:"OLED 0,54 pulgadas",
- capacity:"5 ml / 2 ml TPD",
- resistance:"Plataforma GTX",
- compatibility:"Cartuchos LUXE XR y resistencias GTX",
- draw:"Ambas (MTL y RDL)",
- rating:"6/10",
- flavor:"Bueno",
- batteryReview:"Normal",
- review:"Un aspecto que mejoraría son las filtraciones de líquido.",
- source:"https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max",
- opinion:"Mejorar las filtraciones de líquido."
+ battery:"2800 mAh",power:"Hasta 80 W",screen:"OLED 0,54 pulgadas",capacity:"5 ml / 2 ml TPD",resistance:"Plataforma GTX",compatibility:"Cartuchos LUXE XR y resistencias GTX",draw:"Ambas (MTL y RDL)",
+ rating:"6/10",flavor:"Bueno",batteryReview:"Normal",review:"Un aspecto que mejoraría son las filtraciones de líquido.",
+ source:"https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max"
 },
-
-/* LUXE XR MAX 2 */
 {
- id:"luxexrmax2",
- name:"LUXE XR Max 2",
- brand:"Vaporesso",
- type:"Pod Mod",
+ id:"luxexrmax2",name:"LUXE XR Max 2",brand:"Vaporesso",type:"Pod Mod",
  image:"https://cdn.shopify.com/s/files/1/0703/9873/8521/files/luxe-xr-max2-colors-web-1.webp",
- battery:"3200 mAh",
- power:"5–80 W",
- screen:"TFT 0,96 pulgadas + RGB",
- capacity:"5 ml / 2 ml TPD",
- resistance:"GTX 0,2 Ω Dual Mesh / 0,8 Ω Mesh",
- compatibility:"Cartuchos LUXE XR y resistencias GTX",
- draw:"Ambas (MTL y RDL)",
- rating:"8/10",
- flavor:"Bueno",
- batteryReview:"Muy buena",
- review:"Mejoras de batería, pantalla y uso.",
- source:"https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2",
- opinion:"Mejoras de batería, pantalla y uso."
+ battery:"3200 mAh",power:"5–80 W",screen:"TFT 0,96 pulgadas + RGB",capacity:"5 ml / 2 ml TPD",resistance:"GTX 0,2 Ω Dual Mesh / 0,8 Ω Mesh",compatibility:"Cartuchos LUXE XR y resistencias GTX",draw:"Ambas (MTL y RDL)",
+ rating:"8/10",flavor:"Bueno",batteryReview:"Muy buena",review:"Mejoras de batería, pantalla y uso.",
+ source:"https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2"
 }
-
 ];
 
 function renderProducts(){
  const q=document.getElementById("search").value.toLowerCase();
  const brand=document.getElementById("brand").value;
  const type=document.getElementById("type").value;
-
  const filtered=products.filter(p=>
   (p.name+" "+p.brand).toLowerCase().includes(q) &&
   (!brand || p.brand===brand) &&
   (!type || p.type===type)
  );
-
  document.getElementById("productGrid").innerHTML=filtered.map((p,i)=>`
   ${(i===0 || filtered[i-1].brand!==p.brand)?`<div class="brand-divider"><span>${p.brand}</span><small>${filtered.filter(x=>x.brand===p.brand).length} dispositivos</small></div>`:""}
   <article class="card">
    <div class="card-image">
-    <img src="${p.image}"
-     alt="${p.name} - colores"
-     loading="lazy"
+    <img src="${p.image}" alt="${p.name} - colores" loading="lazy"
      onerror="this.onerror=null;this.src='https://placehold.co/600x400/fff7fb/ec4899?text=${encodeURIComponent(p.name)}'">
    </div>
    <div class="card-body">
@@ -804,7 +454,6 @@ function renderProducts(){
 function openProduct(id){
  const p=products.find(x=>x.id===id);
  if(!p)return;
-
  const specs=[
   ["Batería",p.battery],
   ["Potencia",p.power],
@@ -813,41 +462,26 @@ function openProduct(id){
   ["Resistencias",p.resistance],
   ["Calada",p.draw]
  ];
-
  document.getElementById("modalBody").innerHTML=`
   <span class="tag">${p.brand} · ${p.type}</span>
   <h2>${p.name}</h2>
-
-  <img class="modal-main-image"
-   src="${p.image}"
-   alt="${p.name}"
-   onerror="this.style.display='none'">
-
+  <img class="modal-main-image" src="${p.image}" alt="${p.name}" onerror="this.style.display='none'">
   <div class="specs">
    ${specs.map(s=>`
-    <div class="spec">
-     <small>${s[0]}</small>
-     <strong>${s[1]||"Pendiente"}</strong>
-    </div>
+    <div class="spec"><small>${s[0]}</small><strong>${s[1]||"Pendiente"}</strong></div>
    `).join("")}
   </div>
-
   <h3>Compatibilidad</h3>
   <p>${p.compatibility}</p>
-
   <div class="review">
-   <strong>Opinión de Jorge</strong>
+   <strong>${p.rating==="Valoración pendiente"?"Valoración de Jorge pendiente":"Opinión de Jorge"}</strong>
    <div class="rating">${p.rating}</div>
    ${p.flavor?`<p><b>Sabor:</b> ${p.flavor}</p>`:""}
    ${p.batteryReview?`<p><b>Batería:</b> ${p.batteryReview}</p>`:""}
    <p>${p.review}</p>
   </div>
-
-  <p><small>Las especificaciones técnicas proceden de la información del fabricante. La opinión es personal.</small></p>
-
-  <a class="source" href="${p.source}" target="_blank" rel="noopener">
-   Consultar ficha oficial de ${p.brand}
-  </a>
+  <p><small>Las especificaciones técnicas deben contrastarse con la ficha del fabricante. Las valoraciones son personales.</small></p>
+  <a class="source" href="${p.source}" target="_blank" rel="noopener">Consultar ficha oficial de ${p.brand}</a>
  `;
  document.getElementById("modal").style.display="block";
 }
@@ -868,15 +502,11 @@ function setupCompare(){
 function compare(){
  const a=products.find(p=>p.id===document.getElementById("compareA").value);
  const b=products.find(p=>p.id===document.getElementById("compareB").value);
-
  if(!a||!b)return;
-
  if(a.id===b.id){
-  document.getElementById("comparison").innerHTML=
-   "Selecciona dos dispositivos diferentes.";
+  document.getElementById("comparison").innerHTML="Selecciona dos dispositivos diferentes.";
   return;
  }
-
  const rows=[
   ["Batería","battery"],
   ["Potencia","power"],
@@ -886,22 +516,11 @@ function compare(){
   ["Calada","draw"],
   ["Compatibilidad","compatibility"]
  ];
-
  document.getElementById("comparison").innerHTML=`
   <div style="overflow-x:auto">
    <table>
-    <tr>
-     <th>Característica</th>
-     <th>${a.name}</th>
-     <th>${b.name}</th>
-    </tr>
-    ${rows.map(r=>`
-     <tr>
-      <td>${r[0]}</td>
-      <td>${a[r[1]]||"Pendiente"}</td>
-      <td>${b[r[1]]||"Pendiente"}</td>
-     </tr>
-    `).join("")}
+    <tr><th>Característica</th><th>${a.name}</th><th>${b.name}</th></tr>
+    ${rows.map(r=>`<tr><td>${r[0]}</td><td>${a[r[1]]||"Pendiente"}</td><td>${b[r[1]]||"Pendiente"}</td></tr>`).join("")}
    </table>
   </div>
  `;
@@ -910,20 +529,15 @@ function compare(){
 function calculate(){
  const amount=Number(document.getElementById("amount").value);
  const rate=Number(document.getElementById("rate").value);
-
  if(!Number.isFinite(amount)||!Number.isFinite(rate)||amount<0||rate<0){
-  document.getElementById("calcResult").textContent=
-   "Introduce cantidades válidas.";
+  document.getElementById("calcResult").textContent="Introduce cantidades válidas.";
   return;
  }
-
- document.getElementById("calcResult").textContent=
-  "Resultado matemático: "+(amount*rate/100).toFixed(2)+" €";
+ document.getElementById("calcResult").textContent="Resultado matemático: "+(amount*rate/100).toFixed(2)+" €";
 }
 
 renderProducts();
 setupCompare();
 </script>
-
 </body>
 </html>
