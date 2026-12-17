@@ -128,6 +128,7 @@ input,select,textarea{
  background:white;
  transition:.2s;
 }
+.brand-divider{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--light);padding:10px 2px 12px;margin-top:8px;color:var(--pink);font-size:20px;font-weight:900;letter-spacing:1px}.brand-divider small{font-size:12px;color:var(--muted);font-weight:normal;letter-spacing:0}
 .card:hover{
  transform:translateY(-3px);
  box-shadow:0 12px 30px #ec48991a;
@@ -309,7 +310,8 @@ footer strong{color:var(--ink)}
 
   <select id="brand" onchange="renderProducts()">
    <option value="">Todas las marcas</option>
-   <option value="Vaporesso">Vaporesso</option>
+   <option value="OXVA">OXVA</option>
+  <option value="Vaporesso">Vaporesso</option>
   </select>
 
   <select id="type" onchange="renderProducts()">
@@ -354,6 +356,21 @@ footer strong{color:var(--ink)}
  </div>
 
  <div class="grid">
+  <div class="panel">
+   <h3>Familia XLIM · OXVA</h3>
+   <p>Los dispositivos de la familia XLIM utilizan cartuchos XLIM. Comprueba siempre la generación y resistencia compatibles.</p>
+   <a class="source" href="https://www.oxva.com/pages/products" target="_blank" rel="noopener">Información oficial XLIM</a>
+  </div>
+  <div class="panel">
+   <h3>Familia NeXLIM · OXVA</h3>
+   <p>Los dispositivos NeXLIM utilizan cartuchos de su propia familia. No deben confundirse con los cartuchos XLIM.</p>
+   <a class="source" href="https://www.oxva.com/pages/nexlim-2" target="_blank" rel="noopener">Información oficial NeXLIM</a>
+  </div>
+  <div class="panel">
+   <h3>Familia VPRIME · OXVA</h3>
+   <p>Los dispositivos VPRIME utilizan cartuchos específicos VPRIME.</p>
+   <a class="source" href="https://www.oxva.com/pages/products" target="_blank" rel="noopener">Información oficial VPRIME</a>
+  </div>
   <div class="panel">
    <h3>Familia XROS</h3>
    <p>Los dispositivos XROS utilizan cartuchos de la familia XROS.
@@ -457,6 +474,109 @@ footer strong{color:var(--ink)}
 
 <script>
 const products = [
+
+
+/* ========================= OXVA · NeXLIM ========================= */
+{
+ id:"nexlim2",name:"NeXLIM 2",brand:"OXVA",type:"Pod System",
+ image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Black_Warrior_f1f849c5-01e4-4ad5-9633-4c86fde1baa6.avif?v=1781783420",
+ battery:"2000 mAh",power:"5–40 W",screen:"Color 0,85 pulgadas",capacity:"4 ml / 2 ml TPD",resistance:"0,6 Ω / 0,8 Ω",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
+ rating:"7/10",flavor:"Normal",batteryReview:"Buena",review:"Me ha sorprendido gratamente el rendimiento del dispositivo y la calidad de su fabricación. Una propuesta que destaca por sus buenas sensaciones generales.",
+ source:"https://www.oxva.com/pages/nexlim-2",opinion:"Me ha sorprendido gratamente el rendimiento del dispositivo y la calidad de su fabricación."
+},
+{
+ id:"nexlim2mini",name:"NeXLIM 2 Mini",brand:"OXVA",type:"Pod System",
+ image:"https://store.oxva.com/cdn/shop/files/all-color-OXVANeXLIM2mini-2026.jpg?v=1782204254",
+ battery:"Consultar ficha oficial",power:"Consultar ficha oficial",screen:"Control BOOST / ECO",capacity:"4 ml / 2 ml TPD",resistance:"Cartuchos NeXLIM",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
+ rating:"7/10",flavor:"Bueno",batteryReview:"Buena",review:"Me ha sorprendido gratamente el rendimiento y la calidad de fabricación, ofreciendo una experiencia muy satisfactoria.",
+ source:"https://www.oxva.com/pages/nexlim-2",opinion:"Me ha sorprendido gratamente el rendimiento y la calidad de fabricación, ofreciendo una experiencia muy satisfactoria."
+},
+{
+ id:"nexlimgo",name:"NeXLIM GO",brand:"OXVA",type:"Pod System",
+ image:"https://store.oxva.com/cdn/shop/files/1_5b8c2d83-17f7-463d-81ed-577174a0f3ee.jpg?v=1754046183&width=576",
+ battery:"1800 mAh",power:"5–40 W",screen:"Sin pantalla",capacity:"4 ml / 2 ml TPD",resistance:"0,6 / 0,8 / 1,2 Ω",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
+ rating:"Valoración pendiente",review:"Valoración personal pendiente de completar.",
+ source:"https://www.oxva.com/pages/nexlim-go"
+},
+{
+ id:"nexlim",name:"NeXLIM",brand:"OXVA",type:"Pod System",
+ image:"https://store.oxva.com/cdn/shop/files/NeXLIM__New_Colors.jpg?v=1760687210&width=720",
+ battery:"1500 mAh",power:"Consultar ficha oficial",screen:"Pantalla a color",capacity:"4 ml / 2 ml TPD",resistance:"0,6 / 0,8 / 1,2 Ω",compatibility:"Cartuchos NeXLIM",draw:"MTL / RDL",
+ rating:"Valoración pendiente",review:"Valoración personal pendiente de completar.",
+ source:"https://www.oxva.com/pages/products?id=2"
+},
+/* ========================= OXVA · VPRIME ========================= */
+{
+ id:"vprime2",name:"VPRIME 2",brand:"OXVA",type:"Pod Mod",
+ image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/79_5c645257-2fcf-475f-8e78-d592197bc667.avif?v=1788313160",
+ battery:"3400 mAh",power:"Hasta 60 W",screen:"Color 0,98 pulgadas",capacity:"6 ml / 2 ml TPD",resistance:"Cartuchos VPRIME",compatibility:"Cartuchos VPRIME",draw:"RDL / DL",
+ rating:"9/10",flavor:"Bueno",batteryReview:"Muy buena",review:"Esta nueva generación supone una evolución destacable del conjunto, especialmente en diseño, pantalla y facilidad de uso. Una actualización que mejora notablemente la experiencia de manejo.",
+ source:"https://www.oxva.com/pages/products",opinion:"Esta nueva generación supone una evolución destacable del conjunto, especialmente en diseño, pantalla y facilidad de uso."
+},
+{
+ id:"vprime",name:"VPRIME",brand:"OXVA",type:"Pod Mod",
+ image:"https://store.oxva.com/cdn/shop/files/ALL-COLORS.jpg?v=1757077399",
+ battery:"Consultar ficha oficial",power:"Hasta 60 W",screen:"Pantalla a color",capacity:"Consultar ficha oficial",resistance:"Cartuchos VPRIME",compatibility:"Cartuchos VPRIME",draw:"RDL / DL",
+ rating:"6/10",flavor:"Normal",batteryReview:"Buena",review:"Se trata de un kit bastante completo, aunque considero que su ergonomía es un aspecto que podría mejorarse para conseguir una experiencia de uso más cómoda.",
+ source:"https://www.oxva.com/pages/products",opinion:"Se trata de un kit bastante completo, aunque considero que su ergonomía es un aspecto que podría mejorarse para conseguir una experiencia de uso más cómoda."
+},
+/* ========================= OXVA · XLIM ========================= */
+{
+ id:"xlimpro4",name:"XLIM PRO 4",brand:"OXVA",type:"Pod System",
+ image:"https://www.oxva.com/cdn/shop/files/XLIM_PRO_4_all_colors.jpg",
+ battery:"1800 mAh",power:"Hasta 30 W",screen:"Consultar ficha oficial",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Su rendimiento y experiencia de uso hacen que sea uno de esos equipos que siempre quiero llevar conmigo.",
+ source:"https://www.oxva.com/pages/products",opinion:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Su rendimiento y experiencia de uso hacen que sea uno de esos equipos que siempre quiero llevar conmigo."
+},
+{
+ id:"xlim4",name:"XLIM 4",brand:"OXVA",type:"Pod System",
+ image:"https://api.vapeandgo.co.uk/files/product_images/oxva_46aa17659eef35.webp",
+ battery:"1600 mAh",power:"Hasta 30 W",screen:"Anillo LED indicador",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Es uno de esos equipos que, por su rendimiento y comodidad, cuesta dejar de utilizar.",
+ source:"https://www.oxva.com/pages/products",opinion:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Es uno de esos equipos que, por su rendimiento y comodidad, cuesta dejar de utilizar."
+},
+{
+ id:"xlim golite",name:"XLIM GO LITE",brand:"OXVA",type:"Pod System",
+ image:"https://store.oxva.com/cdn/shop/files/ALL_COLOR.jpg?v=1775817311",
+ battery:"1000 mAh",power:"5–30 W",screen:"Indicador RGB",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"8/10",flavor:"Bueno",batteryReview:"Buena",review:"Una opción especialmente interesante para el uso diario, que transmite confianza por la calidad de construcción y su planteamiento práctico.",
+ source:"https://www.oxva.com/pages/xlim-go-lite",opinion:"Una opción especialmente interesante para el uso diario, que transmite confianza por la calidad de construcción y su planteamiento práctico."
+},
+{
+ id:"xlimpro3",name:"XLIM PRO 3",brand:"OXVA",type:"Pod System",
+ image:"https://store.oxva.com/cdn/shop/files/all-colors-oxva-xlim-pro3-best-pod-vape-2025.jpg?v=1760187691",
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"HD 1,05 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"RDL / DL",
+ rating:"6/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo orientado al uso diario, que ofrece una construcción de calidad y transmite confianza en su funcionamiento.",
+ source:"https://www.oxva.com/pages/products?id=2",opinion:"Un dispositivo orientado al uso diario, que ofrece una construcción de calidad y transmite confianza en su funcionamiento."
+},
+{
+ id:"xlim3ultra",name:"XLIM 3 ULTRA",brand:"OXVA",type:"Pod System",
+ image:"https://www.freevap.ch/50200-large_default/xlim-3-ultra-kit-oxva.jpg",
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"Táctil HD 2,2 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",review:"Una opción especialmente recomendable para quienes disfrutan explorando ajustes y posibilidades del dispositivo. Es uno de los mejores equipos que he tenido la oportunidad de probar.",
+ source:"https://www.oxva.com/pages/products?id=2",opinion:"Una opción especialmente recomendable para quienes disfrutan explorando ajustes y posibilidades del dispositivo. Es uno de los mejores equipos que he tenido la oportunidad de probar."
+},
+{
+ id:"xlimgo2",name:"XLIM GO 2",brand:"OXVA",type:"Pod System",
+ image:"https://image.rakuten.co.jp/indian-strawberry/cabinet/oxva-go2_2.jpg",
+ battery:"1500 mAh",power:"Hasta 30 W",screen:"Indicador LED",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"7/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo adecuado para el uso cotidiano, que destaca por ofrecer una experiencia práctica y una construcción que transmite confianza.",
+ source:"https://www.oxva.com/pages/products?id=2",opinion:"Un dispositivo adecuado para el uso cotidiano, que destaca por ofrecer una experiencia práctica y una construcción que transmite confianza."
+},
+{
+ id:"xlimpro2dna",name:"XLIM PRO 2 DNA",brand:"OXVA",type:"Pod System",
+ image:"https://cdn.shopify.com/s/files/1/0690/4961/4577/files/XLIM_PRO_2_DNA_VERSION__all_colors_02.jpg?v=1751395815",
+ battery:"Consultar ficha oficial",power:"Consultar ficha oficial",screen:"Pantalla a color",capacity:"Consultar ficha oficial",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"9/10",flavor:"Muy bueno",batteryReview:"Buena",review:"Su electrónica DNA es uno de sus grandes atractivos. Destaca por la calidad de construcción y por incorporar una plataforma electrónica de alto nivel. Un dispositivo que me ha conquistado.",
+ source:"https://www.oxva.com/pages/products?id=2",opinion:"Su electrónica DNA es uno de sus grandes atractivos. Destaca por la calidad de construcción y por incorporar una plataforma electrónica de alto nivel. Un dispositivo que me ha conquistado."
+},
+{
+ id:"xlim_sq_pro2",name:"XLIM SQ PRO 2",brand:"OXVA",type:"Pod System",
+ image:"https://store.oxva.com/cdn/shop/files/All_Colors_OXVA_XLIM_SQ_PRO_2_Touch_Screen_Pod.jpg?v=1757076903",
+ battery:"1600 mAh",power:"Hasta 30 W",screen:"Pantalla táctil",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
+ rating:"8/10",flavor:"Bueno",batteryReview:"Buena",review:"Un dispositivo con un planteamiento diferente y bastante curioso, que destaca especialmente por su facilidad de uso.",
+ source:"https://www.oxva.com/pages/products?id=2",opinion:"Un dispositivo con un planteamiento diferente y bastante curioso, que destaca especialmente por su facilidad de uso."
+},
 
 /* XROS 6 */
 {
@@ -660,7 +780,8 @@ function renderProducts(){
   (!type || p.type===type)
  );
 
- document.getElementById("productGrid").innerHTML=filtered.map(p=>`
+ document.getElementById("productGrid").innerHTML=filtered.map((p,i)=>`
+  ${(i===0 || filtered[i-1].brand!==p.brand)?`<div class="brand-divider"><span>${p.brand}</span><small>${filtered.filter(x=>x.brand===p.brand).length} dispositivos</small></div>`:""}
   <article class="card">
    <div class="card-image">
     <img src="${p.image}"
@@ -725,7 +846,7 @@ function openProduct(id){
   <p><small>Las especificaciones técnicas proceden de la información del fabricante. La opinión es personal.</small></p>
 
   <a class="source" href="${p.source}" target="_blank" rel="noopener">
-   Consultar ficha oficial de Vaporesso
+   Consultar ficha oficial de ${p.brand}
   </a>
  `;
  document.getElementById("modal").style.display="block";
