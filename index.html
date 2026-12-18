@@ -65,6 +65,11 @@ th{color:var(--pink)}
 .modal-content{max-width:780px;margin:25px auto;background:white;border-radius:20px;padding:24px}
 .close{float:right;border:0;background:var(--light);padding:9px 13px;border-radius:9px;cursor:pointer}
 .modal-main-image{width:100%;height:290px;object-fit:contain;background:var(--pale);border-radius:15px;padding:12px}
+.color-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px;margin:18px 0}
+.color-item{border:1px solid var(--line);border-radius:13px;padding:9px;background:#fff;text-align:center;min-width:0}
+.color-item img{width:100%;height:145px;object-fit:contain;background:var(--pale);border-radius:9px}
+.color-item small{display:block;margin-top:8px;color:var(--ink);font-weight:bold;font-size:12px;line-height:1.35}
+.gallery-heading{margin:22px 0 8px}
 footer{background:#fff5fa;border-top:1px solid var(--line);padding:30px 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
 footer strong{color:var(--ink)}
 @media(max-width:600px){nav{justify-content:center}nav a{margin:0 5px}.hero{padding:35px 22px}.modal-content{padding:16px}}
@@ -245,7 +250,19 @@ const products = [
 /* ================= XLIM SERIES · OXVA ================= */
 {
  id:"xlimpro4",name:"XLIM PRO 4",brand:"OXVA",type:"Pod System",
- image:"https://www.oxva.com/cdn/shop/files/XLIM_PRO_4_all_colors.jpg",
+ image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Flowing_Dark_Blue_bc387d1b-d0c3-4aa2-b4ee-9329e7a08a32.avif?v=1791430411",
+ gallery:[
+  {name:"Flowing Dark Blue",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Flowing_Dark_Blue_bc387d1b-d0c3-4aa2-b4ee-9329e7a08a32.avif?v=1791430411"},
+  {name:"Flowing Moonlight",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Flowing_Moonlight_c6927eae-73f4-4f85-92cc-89ba24d423b3.avif?v=1791430407"},
+  {name:"Flowing Midnight",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Flowing_Midnight_f07a0c34-e51a-4409-b434-52b4f155fa2c.avif?v=1791430411"},
+  {name:"Flowing Ice Blue",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Flowing_Ice_Blue_264d081b-bcdd-436b-8df5-df2005addf8c.avif?v=1791430411"},
+  {name:"Flowing Rose Pink",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Flowing_Rose_Pink_2f2917ce-71d5-4da2-8de9-9832be89448d.avif?v=1791430408"},
+  {name:"Stardust Purple",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Stardust_Purple_687bebcd-ec8f-4562-9e65-d9be09b22cbb.avif?v=1791430411"},
+  {name:"Stardust Blue",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Stardust_Blue_db1dff72-d116-43e5-98ef-e6f8f796c50c.avif?v=1791430411"},
+  {name:"Black Carbon",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Black_Carbon_94639a2b-c76e-4909-b688-8a347265a004.avif?v=1791430411"},
+  {name:"Cocoa Black Leather",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Cocoa_Black_Leather_9735d71b-bc34-4910-a7b9-b9162fefdde9.avif?v=1791430410"},
+  {name:"Glacier Grey Leather",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Glacier_Grey_Leather_110abf6d-8a83-460d-8ac1-838306017407.avif?v=1791430406"}
+ ],
  battery:"1800 mAh",power:"5–30 W",screen:"HD color 0,98 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM ABT",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"10/10",flavor:"Muy bueno",batteryReview:"Muy buena",
  review:"Un dispositivo que se ha convertido en imprescindible en mi día a día. Su rendimiento y experiencia de uso hacen que sea uno de esos equipos que siempre quiero llevar conmigo.",
@@ -269,11 +286,21 @@ const products = [
 },
 {
  id:"xlimpro3",name:"XLIM PRO 3",brand:"OXVA",type:"Pod System",
- image:"https://store.oxva.com/cdn/shop/files/all-colors-oxva-xlim-pro3-best-pod-vape-2025.jpg?v=1760187691",
+ image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Pro_Carbon_icon_73ba6912-d32f-4dbb-9154-c764f3b28b51.avif?v=1761119259",
+ gallery:[
+  {name:"Pro Carbon",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Pro_Carbon_icon_73ba6912-d32f-4dbb-9154-c764f3b28b51.avif?v=1761119259"},
+  {name:"Sky Blue",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Sky_Blue_icon_e473f5f7-4217-4630-9abc-7cf0923ecd28.avif?v=1761119258"},
+  {name:"Race Red",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Race_Red_icon_e6b74a74-5f71-450d-b226-1f4c38d50f6d.avif?v=1761119259"},
+  {name:"Brown Leather",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Brown_Leather_icon_5b6eaf8c-dd3e-4770-a5bb-2c78c2dd5d17.avif?v=1761119259"},
+  {name:"Black Carbon",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Black_Carbon_icon_5d79c2d8-4233-49ca-aded-d9c3c34c1385.avif?v=1761119259"},
+  {name:"Purple Silk",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Purple_Silk_icon_a3c3be15-02b9-4759-8ea8-7281f8ef197f.avif?v=1761119260"},
+  {name:"Pink Silk",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Pink_Silk_icon_6056912f-a30b-49d5-9293-f6ed3fb128e4.avif?v=1761119259"},
+  {name:"Titanium Silk",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Titanium_Silk_icon_53b73f4e-bb00-4f19-9ce9-1b49eb4c5aac.avif?v=1761119259"}
+ ],
  battery:"1500 mAh",power:"Hasta 30 W",screen:"HD 1,05 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"6/10",flavor:"Bueno",batteryReview:"Buena",
  review:"Un dispositivo orientado al uso diario, que ofrece una construcción de calidad y transmite confianza en su funcionamiento.",
- source:"https://www.oxva.com/pages/products"
+ source:"https://www.oxva.com/pages/xlim-pro-3"
 },
 {
  id:"xlim3ultra",name:"XLIM 3 ULTRA",brand:"OXVA",type:"Pod System",
@@ -474,6 +501,7 @@ function openProduct(id){
   <h2>${p.name}</h2>
   <img class="modal-main-image" src="${p.image}" alt="${p.name}"
    onerror="this.onerror=null;this.src='https://placehold.co/600x400/fff7fb/ec4899?text=${encodeURIComponent(p.name)}'">
+  ${p.gallery?`<h3 class="gallery-heading">Colores disponibles</h3><div class="color-gallery">${p.gallery.map(c=>`<div class="color-item"><img src="${c.image}" alt="${p.name} · ${c.name}" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/300x300/fff7fb/ec4899?text=Foto+no+disponible'"><small>${c.name}</small></div>`).join("")}</div>`:""}
   <div class="specs">
    ${specs.map(s=>`
     <div class="spec"><small>${s[0]}</small><strong>${s[1]||"Pendiente"}</strong></div>
