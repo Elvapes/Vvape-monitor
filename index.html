@@ -70,6 +70,12 @@ th{color:var(--pink)}
 .color-item img{width:100%;height:145px;object-fit:contain;background:var(--pale);border-radius:9px}
 .color-item small{display:block;margin-top:8px;color:var(--ink);font-weight:bold;font-size:12px;line-height:1.35}
 .gallery-heading{margin:22px 0 8px}
+.card-color-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:10px 12px 0}
+.card-color-item{min-width:0;text-align:center;font-size:10px;color:var(--muted);line-height:1.25}
+.card-color-item img{width:100%;height:78px;object-fit:contain;background:var(--pale);border:1px solid var(--line);border-radius:9px;padding:4px}
+.card-color-item span{display:block;margin-top:4px;overflow-wrap:anywhere}
+.card-color-more{grid-column:1/-1;text-align:center;color:var(--pink);font-size:11px;font-weight:bold;padding:3px}
+
 footer{background:#fff5fa;border-top:1px solid var(--line);padding:30px 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
 footer strong{color:var(--ink)}
 @media(max-width:600px){nav{justify-content:center}nav a{margin:0 5px}.hero{padding:35px 22px}.modal-content{padding:16px}}
@@ -288,14 +294,14 @@ const products = [
  id:"xlimpro3",name:"XLIM PRO 3",brand:"OXVA",type:"Pod System",
  image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Pro_Carbon_icon_73ba6912-d32f-4dbb-9154-c764f3b28b51.avif?v=1761119259",
  gallery:[
-  {name:"Pro Carbon",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Pro_Carbon_icon_73ba6912-d32f-4dbb-9154-c764f3b28b51.avif?v=1761119259"},
-  {name:"Sky Blue",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Sky_Blue_icon_e473f5f7-4217-4630-9abc-7cf0923ecd28.avif?v=1761119258"},
-  {name:"Race Red",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Race_Red_icon_e6b74a74-5f71-450d-b226-1f4c38d50f6d.avif?v=1761119259"},
-  {name:"Brown Leather",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Brown_Leather_icon_5b6eaf8c-dd3e-4770-a5bb-2c78c2dd5d17.avif?v=1761119259"},
-  {name:"Black Carbon",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Black_Carbon_icon_5d79c2d8-4233-49ca-aded-d9c3c34c1385.avif?v=1761119259"},
-  {name:"Purple Silk",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Purple_Silk_icon_a3c3be15-02b9-4759-8ea8-7281f8ef197f.avif?v=1761119260"},
-  {name:"Pink Silk",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Pink_Silk_icon_6056912f-a30b-49d5-9293-f6ed3fb128e4.avif?v=1761119259"},
-  {name:"Titanium Silk",image:"https://cdn.shopify.com/s/files/1/0502/8033/3505/files/Titanium_Silk_icon_53b73f4e-bb00-4f19-9ce9-1b49eb4c5aac.avif?v=1761119259"}
+  {name:"Black Leather",image:"https://fogfathers.co.uk/cdn/shop/files/oxvaxlim3problackleather.jpg?v=1766591750"},
+  {name:"Brown Leather",image:"https://fogfathers.co.uk/cdn/shop/files/oxvaxlim3probrownleather.jpg?v=1766591749"},
+  {name:"Black Carbon",image:"https://fogfathers.co.uk/cdn/shop/files/oxvaxlim3procarbonblack.jpg?v=1766591749"},
+  {name:"Sky Blue",image:"https://fogfathers.co.uk/cdn/shop/files/oxvaxlim3proskyblue.jpg?v=1766591750"},
+  {name:"Pink Silk",image:"https://fogfathers.co.uk/cdn/shop/files/oxvaxlim3propinksilk.jpg?v=1766594938"},
+  {name:"Pro Carbon",image:"https://fogfathers.co.uk/cdn/shop/files/oxva-xlim-pro-3-pod-vape-kit-pro-carbon.jpg?v=1772025103"},
+  {name:"Race Red",image:"https://fogfathers.co.uk/cdn/shop/files/oxva-xlim-pro-3-race-red.jpg?v=1772025272"},
+  {name:"Titanium Silk",image:"https://fogfathers.co.uk/cdn/shop/files/oxva-xlim-pro-3-titanium-silk.jpg?v=1772025287"}
  ],
  battery:"1500 mAh",power:"Hasta 30 W",screen:"HD 1,05 pulgadas",capacity:"3 ml / 2 ml TPD",resistance:"Cartuchos XLIM",compatibility:"Cartuchos XLIM",draw:"MTL / RDL",
  rating:"6/10",flavor:"Bueno",batteryReview:"Buena",
@@ -473,6 +479,7 @@ function renderProducts(){
     <img src="${p.image}" alt="${p.name} - colores" loading="lazy"
      onerror="this.onerror=null;this.src='https://placehold.co/600x400/fff7fb/ec4899?text=${encodeURIComponent(p.name)}'">
    </div>
+   ${p.gallery?`<div class="card-color-gallery">${p.gallery.slice(0,4).map(c=>`<div class="card-color-item"><img src="${c.image}" alt="${p.name} · ${c.name}" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/180x180/fff7fb/ec4899?text=Color'"><span>${c.name}</span></div>`).join("")}<div class="card-color-more">${p.gallery.length} colores disponibles · Ver ficha para verlos todos</div></div>`:""}
    <div class="card-body">
     <span class="tag">${p.brand} · ${p.type}</span>
     <h3>${p.name}</h3>
